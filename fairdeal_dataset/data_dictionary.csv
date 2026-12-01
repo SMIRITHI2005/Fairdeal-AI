@@ -1,0 +1,147 @@
+file_name,column_name,data_type,description,example_value,allowed_values,nullable,related_table,business_purpose
+transactions.csv,transaction_id,String,Unique identifier for a vehicle purchase transaction,TXN000001,TXN######,False,Primary Key,Links vehicle sale to F&I products and audit results
+transactions.csv,customer_id,String,Foreign key referencing fictional customer profile,CUST000123,CUST######,False,customers.csv,Supports customer history and segment stratification
+transactions.csv,transaction_date,Date (YYYY-MM-DD),Date vehicle purchase occurred,2026-03-14,2025-10-01 to 2026-11-30,False,dealership_policies.csv,Determines effective policy version and time trends
+transactions.csv,transaction_time,Time (HH:MM:SS),Local dealership timestamp of transaction,14:22:09,09:00:00 to 19:59:59,False,None,Orders consent/disclosure/exception events
+transactions.csv,store_id,String,Foreign key referencing dealership store,STORE001,STORE001-STORE005,False,stores.csv,Enables store-level benchmarking and policy lookup
+transactions.csv,advisor_id,String,Foreign key referencing F&I advisor assigned to deal,ADV003,ADV001-ADV025,False,advisors.csv,"Enables advisor-level compliance, ML, and fairness audits"
+transactions.csv,vehicle_id,String,Unique synthetic vehicle identifier for the deal,VEH000001,VEH######,False,None,Identifies the purchased vehicle
+transactions.csv,vehicle_make,String,Vehicle manufacturer name,Toyota,"Toyota, Honda, Ford, Chevrolet, BMW, etc.",False,None,Provides vehicle context for pricing analysis
+transactions.csv,vehicle_model,String,Vehicle model name,RAV4,Catalog models,False,None,Provides vehicle context for pricing analysis
+transactions.csv,vehicle_year,Integer,Model year of the purchased vehicle,2025,2015-2026,False,None,"Used in warranty, tire, and maintenance eligibility rules"
+transactions.csv,vehicle_category,String,Standardized vehicle body/powertrain segment,SUV,"Sedan, SUV, Truck, Luxury, EV/Hybrid",False,None,Stratification control variable for fairness & ML engines
+transactions.csv,vehicle_condition,String,Sale condition classification,New,"New, Certified Pre-Owned, Used",False,None,Controls eligibility and baseline pricing expectations
+transactions.csv,vehicle_price,Decimal (2 dp),Negotiated vehicle purchase price in USD,35420.00,> 0.00,False,None,Used to compute LTV ratio and deal size
+transactions.csv,down_payment,Decimal (2 dp),Upfront cash/trade-in equity paid by buyer in USD,5000.00,>= 0.00,False,None,Determines financed principal and GAP eligibility
+transactions.csv,financing_type,String,Payment structure for the vehicle purchase,Loan,"Loan, Lease, Cash",False,None,Primary driver of GAP eligibility and fairness comparison
+transactions.csv,loan_amount,Decimal (2 dp),Financed principal amount (0.00 for Cash),30420.00,>= 0.00,False,None,Computes LTV ratio for GAP policy validation
+transactions.csv,loan_term_months,Integer,Duration of loan or lease in months (0 for Cash),60,"0, 24, 36, 48, 60, 72, 84",False,None,Like-for-like fairness control for financing terms
+transactions.csv,interest_rate,Decimal (2 dp),Annual percentage rate (0.00 for Cash),5.85,0.00-15.00,False,None,Captures financing cost context
+transactions.csv,transaction_status,String,Final operational state of the vehicle deal,Completed,"Completed, Pending, Cancelled",False,None,Guards against flagging pre-F&I cancelled deals
+transactions.csv,state,String,US state abbreviation of the dealership store,CA,"CA, WA, IL, OH, TX",False,stores.csv,Geographic grouping
+transactions.csv,region,String,Dealership geographic region,West,"West, Midwest, South",False,stores.csv,Regional fairness and operational comparison
+transactions.csv,currency,String,ISO currency code for all monetary values,USD,USD,False,None,Explicitly standardizes monetary units
+transaction_products.csv,transaction_product_id,String,Unique primary key for each transaction-product evaluation,TXP000001,TXP######,False,Primary Key,"Links product records to consent, exceptions, and ground truth"
+transaction_products.csv,transaction_id,String,Foreign key referencing vehicle transaction,TXN000001,TXN######,False,transactions.csv,Associates F&I product evaluation with vehicle deal
+transaction_products.csv,product_id,String,Catalog identifier for specific F&I product tier,PROD002,PROD001-PROD012,False,None,Identifies exact product configuration
+transaction_products.csv,product_type,String,Canonical F&I product type matching policy table,Extended Warranty,5 canonical product types,False,dealership_policies.csv,Joins each product evaluation to governing policy
+transaction_products.csv,product_category,String,High-level F&I product category,Extended Warranty,5 canonical product categories,False,None,Supports category-level rollups and reporting
+transaction_products.csv,product_offered,Boolean,Indicates whether the product was presented to the customer,True,"True, False",False,None,Computes offer rates and identifies non-offer patterns
+transaction_products.csv,offer_date,Date (YYYY-MM-DD),Date product was offered (null when Not Offered),2026-03-14,YYYY-MM-DD,True,None,Verifies chronological consistency with transaction_date
+transaction_products.csv,product_status,String,Outcome status of the product evaluation,Purchased,"Purchased, Declined, Not Offered, Cancelled",False,None,Summarizes lifecycle state consistently
+transaction_products.csv,product_purchased,Boolean,True if customer purchased the product (including later cancelled),True,"True, False",False,None,Drives conversion metrics and revenue calculations
+transaction_products.csv,product_declined,Boolean,True if offered and customer declined,False,"True, False",False,None,Tracks customer decline decisions
+transaction_products.csv,product_not_offered,Boolean,True if product was not offered to customer,False,"True, False",False,None,Mutually exclusive with purchased/declined
+transaction_products.csv,eligibility_status,String,Policy eligibility determination from vehicle/financing rules,Eligible,"Eligible, Ineligible",False,dealership_policies.csv,Prevents false positives in fairness & detects ineligible sales
+transaction_products.csv,eligibility_reason,String,Documented reason for eligibility or non-offer status,Meets policy criteria,Free-text standardized reasons,False,None,Provides explainability for compliance and fairness audits
+transaction_products.csv,product_price,Decimal (2 dp),Quoted or sold retail price in USD (null if Not Offered),2140.00,>= 0.00,True,None,Primary input for pricing compliance and ML outlier detection
+transaction_products.csv,approved_price,Decimal (2 dp),Policy- or manager-approved price in USD (null if Not Offered or missing anomaly),2140.00,>= 0.00,True,exception_approvals.csv,Detects overcharging vs approved amount or missing approvals
+transaction_products.csv,base_product_cost,Decimal (2 dp),Wholesale dealer cost of product in USD,1155.60,> 0.00,False,None,Enables margin analysis in ML anomaly engine
+transaction_products.csv,coverage_level,String,Coverage tier evaluated for the product,Standard,"Basic, Standard, Premium",False,None,Explains legitimate price differences in Fairness Engine
+transaction_products.csv,coverage_term_months,Integer,Coverage contract length in months,48,"12, 24, 36, 48, 60, 72",False,None,Explains legitimate duration-based price differences
+transaction_products.csv,product_provider,String,Fictional third-party administrator or insurer name,Aegis Auto Protection,5 fictional providers,False,None,Supports provider-level breakdowns
+transaction_products.csv,cancellation_status,String,Post-sale cancellation state,Not Cancelled,"Not Cancelled, Cancelled, Invalid Cancellation",False,None,Identifies legitimate refunds vs invalid cancellation records
+transaction_products.csv,cancellation_date,Date (YYYY-MM-DD),Date product was cancelled (null if not cancelled),2026-04-02,YYYY-MM-DD,True,None,Validates refund window compliance
+transaction_products.csv,refund_amount,Decimal (2 dp),Refund issued in USD upon cancellation (0.00 if active),0.00,>= 0.00,False,None,Verifies refund calculation against cancellation policy
+advisors.csv,advisor_id,String,Unique F&I advisor identifier,ADV001,ADV001-ADV025,False,Primary Key,Links advisors to transactions and monthly metrics
+advisors.csv,advisor_name,String,Fictional advisor full name,Elena Mercer,Fictional names,False,None,Human-readable identifier in audit dashboards
+advisors.csv,store_id,String,Dealership store where advisor works,STORE001,STORE001-STORE005,False,stores.csv,Groups advisors for intra-store peer comparisons
+advisors.csv,region,String,Region of the advisor's store,West,"West, Midwest, South",False,stores.csv,Supports regional benchmarking
+advisors.csv,experience_years,Integer,Years of F&I industry experience,7,1-14,False,None,Contextualizes pricing/conversion differences
+advisors.csv,joining_date,Date (YYYY-MM-DD),Fictional hire date at dealership,2018-04-12,YYYY-MM-DD,False,None,Validates advisor tenure prior to transactions
+advisors.csv,employment_status,String,Current employment state,Active,"Active, On Leave, Inactive",False,None,Tracks active workforce
+advisors.csv,advisor_role,String,Job title within F&I department,Senior F&I Manager,"Senior F&I Manager, F&I Advisor, F&I Specialist",False,None,Distinguishes seniority levels
+advisors.csv,assigned_department,String,Assigned dealership department,Finance & Insurance,Finance & Insurance,False,None,Confirms departmental scope
+advisors.csv,training_completed,Boolean,Whether annual F&I compliance training is completed,True,"True, False",False,None,Flags compliance training gaps
+advisors.csv,compliance_training_date,Date (YYYY-MM-DD),Date of most recent compliance training (null if incomplete),2025-05-19,YYYY-MM-DD,True,None,Audits training currency
+advisors.csv,performance_period,String,Overall dataset evaluation window,2025-10 to 2026-11,2025-10 to 2026-11,False,None,Documents reporting horizon
+stores.csv,store_id,String,Unique dealership store identifier,STORE001,STORE001-STORE005,False,Primary Key,Master identifier for dealership stores
+stores.csv,store_name,String,Fictional dealership name,Summit Valley Auto Mall,Fictional names,False,None,Display name in store audit reports
+stores.csv,region,String,Geographic region,West,"West, Midwest, South",False,None,Groups stores into 3 regions
+stores.csv,state,String,US state abbreviation,CA,"CA, WA, IL, OH, TX",False,None,Supports state-level slicing
+stores.csv,dealership_type,String,Store business format,Franchise,"Franchise, Multi-Brand, Luxury Franchise",False,None,Contextualizes product mix differences
+stores.csv,store_size,String,Relative store volume tier,Large,"Large, Medium, Small",False,None,Explains transaction volume differences
+stores.csv,opening_date,Date (YYYY-MM-DD),Store opening date,2014-05-12,YYYY-MM-DD,False,None,Establishes store maturity
+stores.csv,monthly_transaction_capacity,Integer,Target monthly retail vehicle volume,120,70-120,False,None,Used to weight realistic transaction distribution
+stores.csv,active_status,Boolean,Whether store is currently operating,True,"True, False",False,None,Filters active dealerships
+customers.csv,customer_id,String,Unique fictional customer identifier,CUST000001,CUST######,False,Primary Key,Links repeat purchases without storing PII
+customers.csv,customer_segment,String,Generic non-protected business buyer segment,Standard Retail,"Standard Retail, Value-Focused, Commuter, Premium Enthusiast, Commercial Fleet",False,None,Supports non-PII fairness & behavioral comparisons
+customers.csv,customer_type,String,Retail vs commercial buyer classification,Individual,"Individual, Business",False,None,Distinguishes consumer vs fleet transactions
+customers.csv,customer_relationship_duration,Integer,Months since initial dealership relationship (0 if new),0,0-96,False,None,Captures returning-customer tenure
+customers.csv,first_time_buyer,Boolean,True if first-time vehicle buyer,False,"True, False",False,None,Provides buyer experience context
+customers.csv,returning_customer,Boolean,True if repeat customer of the dealership network,False,"True, False",False,None,Consistent with repeat transaction occurrences
+customers.csv,customer_region,String,Customer's primary geographic region,West,"West, Midwest, South",False,None,Allows cross-region shopping analysis
+dealership_policies.csv,policy_id,String,Unique identifier for synthetic policy version,POL001,POL###,False,Primary Key,Uniquely identifies governing rule version
+dealership_policies.csv,policy_name,String,Descriptive synthetic policy title,Synthetic Demo Policy - Extended Warranty - STORE001 v1.0,Free text,False,None,Clearly labels policy as synthetic demonstration rule
+dealership_policies.csv,policy_category,String,Policy governance domain,"Pricing, Eligibility & Compliance","Pricing, Eligibility & Compliance",False,None,Categorizes audit rules
+dealership_policies.csv,store_id,String,Store governed by this policy,STORE001,STORE001-STORE005,False,stores.csv,Supports store-specific thresholds
+dealership_policies.csv,product_type,String,F&I product type governed by this policy,Extended Warranty,5 canonical product types,False,None,Joins with transaction_products.product_type
+dealership_policies.csv,effective_from,Date (YYYY-MM-DD),First date policy version is effective (inclusive),2025-10-01,YYYY-MM-DD,False,None,Matches transaction_date to active policy
+dealership_policies.csv,effective_to,Date (YYYY-MM-DD),Last date policy version is effective (inclusive),2026-03-31,YYYY-MM-DD,False,None,Prevents overlapping or ambiguous rules
+dealership_policies.csv,policy_version,String,Version identifier,v1.0,"v1.0, v2.0",False,None,Supports version-over-version fairness/pricing controls
+dealership_policies.csv,minimum_price,Decimal (2 dp),Minimum permitted retail price without discount exception,1133.00,> 0.00,False,None,Evaluates below-minimum pricing anomalies
+dealership_policies.csv,maximum_price,Decimal (2 dp),Maximum permitted retail price cap in USD,3759.50,> minimum_price,False,None,Evaluates price-exceeds-maximum violations
+dealership_policies.csv,approved_price_range,String,Formatted min-max approved range in USD,1133.00-3759.50,min-max,False,None,Human-readable policy price band
+dealership_policies.csv,approval_required,Boolean,True if out-of-threshold pricing requires manager approval,True,"True, False",False,None,Prevents flagging missing approvals where not required
+dealership_policies.csv,approval_threshold,Decimal (2 dp),Price threshold above which manager approval is required,3347.50,Between minimum_price and maximum_price,False,None,Triggers exception approval checks
+dealership_policies.csv,consent_required,Boolean,True if documented customer consent is mandatory,True,"True, False",False,None,Drives consent compliance rule
+dealership_policies.csv,disclosure_required,Boolean,True if formal disclosure is mandatory under this version,True,"True, False",False,None,Drives disclosure compliance rule (False on v1 Maintenance Plan)
+dealership_policies.csv,eligibility_rule,String,Synthetic rule expression defining vehicle/financing eligibility,"financing_type in ['Loan','Lease'] AND ltv_ratio >= 0.70",Rule expression,False,None,Machine- and human-readable eligibility logic
+dealership_policies.csv,cancellation_rule,String,Synthetic demo cancellation & refund rule,Synthetic demo rule: Full refund within 30 days...,Rule text,False,None,Validates refund_amount compliance
+dealership_policies.csv,policy_status,String,Lifecycle status of policy version,Active,"Active, Superseded",False,None,Distinguishes current vs historical policy versions
+consent_disclosures.csv,consent_record_id,String,Unique identifier for consent/disclosure audit record,CNS000001,CNS######,False,Primary Key,Tracks audit trail for offered products
+consent_disclosures.csv,transaction_product_id,String,Foreign key referencing offered transaction_product,TXP000001,TXP######,False,transaction_products.csv,Links consent/disclosure evidence to product
+consent_disclosures.csv,consent_status,String,Status of customer consent capture,Obtained,"Obtained, Declined, Missing, Pending",False,None,Detects unconsented product sales
+consent_disclosures.csv,consent_timestamp,Timestamp (ISO 8601),Timestamp consent was recorded (null if Missing),2026-03-14T14:32:11,YYYY-MM-DDTHH:MM:SS,True,None,Detects timestamp ordering violations vs disclosure
+consent_disclosures.csv,consent_method,String,Channel used to capture consent,E-Signature,"E-Signature, Wet Signature, Verbal Recorded, None",False,None,Audits signature method
+consent_disclosures.csv,disclosure_status,String,Status of required F&I disclosure delivery,Provided,"Provided, Missing, Incomplete, Not Required",False,None,Detects missing required disclosures
+consent_disclosures.csv,disclosure_timestamp,Timestamp (ISO 8601),Timestamp disclosure was delivered (null if Missing/Not Required),2026-03-14T14:25:04,YYYY-MM-DDTHH:MM:SS,True,None,Verifies disclosure occurred before consent
+consent_disclosures.csv,disclosure_method,String,Delivery channel for disclosures,Digital Portal,"Digital Portal, Paper Packet, In-Person Review, None",False,None,Supports channel audit
+consent_disclosures.csv,customer_decision,String,Recorded customer decision on documentation,Accepted,"Accepted, Declined, Cancelled, Undocumented",False,None,Cross-checks against product_status
+consent_disclosures.csv,document_reference,String,Document archive reference ID (null if incomplete),DOC-2026-000001,DOC-YYYY-######,True,None,Verifies document completeness
+consent_disclosures.csv,digital_signature_status,String,Verification status of e-signature,Verified,"Verified, Unsigned, Invalid, Not Applicable",False,None,Detects invalid or unsigned digital contracts
+consent_disclosures.csv,documentation_status,String,Overall packet integrity classification,Complete,"Complete, Incomplete, Missing, Inconsistent",False,None,Summarizes documentation audit status
+exception_approvals.csv,exception_id,String,Unique identifier for pricing/policy exception request,EXC000001,EXC######,False,Primary Key,Tracks manager review of out-of-policy pricing
+exception_approvals.csv,transaction_product_id,String,Foreign key referencing transaction_product,TXP000045,TXP######,False,transaction_products.csv,Links exception approval to product record
+exception_approvals.csv,exception_type,String,Category of policy exception requested,Price Above Threshold,"Price Above Threshold, Price Below Minimum, Eligibility Override, Bundle Discount Exception",False,None,Classifies exception triggers
+exception_approvals.csv,requested_price,Decimal (2 dp),Price submitted by advisor for approval in USD,3395.00,> 0.00,False,None,Compares requested vs approved vs billed prices
+exception_approvals.csv,approved_price,Decimal (2 dp),Price authorized by manager (null if Rejected/Missing/Pending),3395.00,> 0.00,True,None,Verifies authorized amount
+exception_approvals.csv,requested_by,String,Advisor ID requesting the exception,ADV022,ADV001-ADV025,False,advisors.csv,Tracks advisor exception request frequency
+exception_approvals.csv,approved_by,String,Fictional manager ID reviewing request (null if Missing),MGR005,MGR001-MGR005,True,None,Audits approving authority
+exception_approvals.csv,approval_status,String,Decision outcome of exception request,Approved,"Approved, Rejected, Pending, Missing",False,None,Flags rejected or missing approvals that proceeded
+exception_approvals.csv,request_timestamp,Timestamp (ISO 8601),Timestamp exception request was submitted,2026-04-10T11:15:20,YYYY-MM-DDTHH:MM:SS,False,None,Audit trail start time
+exception_approvals.csv,approval_timestamp,Timestamp (ISO 8601),Timestamp of decision (>= request_timestamp; null if Missing),2026-04-10T11:34:20,YYYY-MM-DDTHH:MM:SS,True,None,Validates turnaround and approval timing
+exception_approvals.csv,rejection_reason,String,Manager explanation when approval_status is Rejected,Requested markup exceeds maximum policy ceiling,Free text,True,None,Documents why exception was denied
+exception_approvals.csv,exception_comments,String,Contextual notes on the exception request,Standard manager-approved F&I pricing exception,Free text,False,None,Provides audit context
+advisor_monthly_performance.csv,performance_id,String,Unique key for advisor-month summary row,PERF00001,PERF#####,False,Primary Key,Tracks longitudinal advisor KPIs
+advisor_monthly_performance.csv,advisor_id,String,Foreign key referencing advisor,ADV001,ADV001-ADV025,False,advisors.csv,Identifies advisor
+advisor_monthly_performance.csv,store_id,String,Foreign key referencing advisor's store,STORE001,STORE001-STORE005,False,stores.csv,Enables store-level KPI comparisons
+advisor_monthly_performance.csv,performance_month,String (YYYY-MM),Calendar month of aggregated metrics,2026-07,2025-10 to 2026-11,False,None,Detects sudden month-over-month advisor shifts
+advisor_monthly_performance.csv,total_transactions,Integer,Count of vehicle deals handled by advisor in month,15,>= 0,False,transactions.csv,Monthly deal volume
+advisor_monthly_performance.csv,eligible_transactions,Integer,Count of deals with >= 1 eligible F&I product,14,0 to total_transactions,False,transactions.csv,Eligible opportunity base
+advisor_monthly_performance.csv,products_offered,Integer,Total F&I products offered by advisor in month,28,>= 0,False,transaction_products.csv,Product presentation activity
+advisor_monthly_performance.csv,products_purchased,Integer,Total F&I products purchased (incl. later cancelled) in month,14,0 to products_offered,False,transaction_products.csv,Product sales volume
+advisor_monthly_performance.csv,total_product_revenue,Decimal (2 dp),Sum of product_price for purchased products in USD,18420.00,>= 0.00,False,transaction_products.csv,Gross F&I revenue generated
+advisor_monthly_performance.csv,average_product_price,Decimal (2 dp),Mean product_price across purchased products in USD,1315.71,>= 0.00,False,transaction_products.csv,Detects advisor pricing elevation or spikes
+advisor_monthly_performance.csv,gap_offer_rate,Decimal (2 dp),Percentage of eligible GAP evaluations offered (0-100),83.33,0.00-100.00,False,transaction_products.csv,Detects high/low GAP offer anomalies
+advisor_monthly_performance.csv,gap_purchase_rate,Decimal (2 dp),Percentage of eligible GAP evaluations purchased (0-100),41.67,0.00-100.00,False,transaction_products.csv,Monitors GAP conversion rates
+advisor_monthly_performance.csv,warranty_offer_rate,Decimal (2 dp),Percentage of eligible Extended Warranty evaluations offered (0-100),90.91,0.00-100.00,False,transaction_products.csv,Monitors Warranty offer parity
+advisor_monthly_performance.csv,warranty_purchase_rate,Decimal (2 dp),Percentage of eligible Extended Warranty evaluations purchased (0-100),45.45,0.00-100.00,False,transaction_products.csv,Monitors Warranty conversion rates
+test_ground_truth.csv,test_case_id,String,Unique evaluation test-case identifier,TC0001,TC####,False,Primary Key,Benchmark key (excluded from model inputs)
+test_ground_truth.csv,transaction_id,String,Foreign key referencing evaluated transaction,TXN000120,TXN######,False,transactions.csv,Maps evaluation result to source transaction
+test_ground_truth.csv,transaction_product_id,String,Foreign key referencing evaluated transaction_product,TXP000311,TXP######,False,transaction_products.csv,Maps evaluation result to specific product line
+test_ground_truth.csv,expected_engine,String,Primary FairDeal AI engine expected to evaluate case,Rule-Based Compliance,"Rule-Based Compliance, ML Anomaly Detection, Fairness Analytics",False,None,Routes benchmark evaluation per engine
+test_ground_truth.csv,scenario_type,String,High-level evaluation scenario category,Compliance Violation,"Pricing Anomaly, Compliance Violation, Compliance Control Case, Advisor/Store Anomaly, Fairness Disparity, Fairness Legitimate Difference, Fairness Small Sample Safeguard",False,None,Groups precision/recall metrics by category
+test_ground_truth.csv,injected_condition,String,Specific injected scenario or control condition identifier,missing_consent,Condition identifiers,False,None,Enables granular scenario-level evaluation
+test_ground_truth.csv,expected_detection,Boolean,True if engine should flag; False for legitimate/control cases,True,"True, False",False,None,Measures both detection recall and false-positive control
+test_ground_truth.csv,expected_severity,String,Expected alert severity (None when expected_detection=False),Critical,"Critical, High, Medium, Low, None",False,None,Evaluates severity calibration
+test_ground_truth.csv,explanation,String,Human-readable audit rationale for expected outcome,Product purchased where policy requires consent...,Free text,False,None,Supports explainability validation
+data_dictionary.csv,file_name,String,Name of the dataset CSV file,transactions.csv,CSV file names,False,None,Organizes schema documentation by table
+data_dictionary.csv,column_name,String,Exact column header in the CSV file,transaction_id,Column names,False,None,Identifies documented field
+data_dictionary.csv,data_type,String,Logical data type and formatting standard,String,"String, Integer, Decimal (2 dp), Boolean, Date (YYYY-MM-DD), Timestamp (ISO 8601)",False,None,Guides schema validation
+data_dictionary.csv,description,String,Clear explanation of what the field represents,Unique identifier...,Free text,False,None,Onboarding and governance documentation
+data_dictionary.csv,example_value,String,Representative synthetic value,TXN000001,Free text,False,None,Illustrates expected formatting
+data_dictionary.csv,allowed_values,String,Domain constraints or valid categories,TXN######,Free text,False,None,Defines data quality assertions
+data_dictionary.csv,nullable,Boolean,Whether null/empty values are structurally valid,False,"True, False",False,None,Distinguishes structural nulls from missing-data errors
+data_dictionary.csv,related_table,String,Primary Key marker or referenced foreign-key table,Primary Key,"Primary Key, None, or CSV filename",False,None,Documents relational ER structure
+data_dictionary.csv,business_purpose,String,How the field is used by FairDeal AI engines,Links vehicle sale...,Free text,False,None,Connects schema to analytics use cases

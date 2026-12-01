@@ -1,0 +1,455 @@
+exception_id,transaction_product_id,exception_type,requested_price,approved_price,requested_by,approved_by,approval_status,request_timestamp,approval_timestamp,rejection_reason,exception_comments
+EXC000001,TXP000055,Price Above Threshold,3504.92,3504.92,ADV014,MGR003,Approved,2025-10-02T17:25:12,2025-10-02T17:52:12,,Standard manager-approved F&I pricing exception
+EXC000002,TXP000102,Price Below Minimum,965.07,965.07,ADV012,MGR003,Approved,2025-10-04T10:49:36,2025-10-04T10:59:36,,Standard manager-approved F&I pricing exception
+EXC000003,TXP000256,Price Below Minimum,458.05,458.05,ADV022,MGR005,Approved,2025-10-08T12:06:49,2025-10-08T12:29:49,,Standard manager-approved F&I pricing exception
+EXC000004,TXP000258,Price Above Threshold,3766.04,3766.04,ADV022,MGR005,Approved,2025-10-08T12:06:49,2025-10-08T12:35:49,,Standard manager-approved F&I pricing exception
+EXC000005,TXP000351,Price Above Threshold,1109.86,1109.86,ADV022,MGR005,Approved,2025-10-11T13:48:18,2025-10-11T14:22:18,,Standard manager-approved F&I pricing exception
+EXC000006,TXP000352,Price Above Threshold,1096.22,1096.22,ADV022,MGR005,Approved,2025-10-11T13:48:18,2025-10-11T14:11:18,,Standard manager-approved F&I pricing exception
+EXC000007,TXP000367,Price Below Minimum,1055.41,1055.41,ADV001,MGR001,Approved,2025-10-12T09:57:13,2025-10-12T10:34:13,,Standard manager-approved F&I pricing exception
+EXC000008,TXP000425,Price Below Minimum,390.77,390.77,ADV021,MGR005,Approved,2025-10-13T11:52:08,2025-10-13T12:19:08,,Standard manager-approved F&I pricing exception
+EXC000009,TXP000436,Price Above Threshold,1183.11,1183.11,ADV022,MGR005,Approved,2025-10-13T15:31:20,2025-10-13T16:16:20,,Standard manager-approved F&I pricing exception
+EXC000010,TXP000535,Price Above Threshold,3448.86,3448.86,ADV016,MGR004,Approved,2025-10-16T17:18:06,2025-10-16T17:59:06,,Standard manager-approved F&I pricing exception
+EXC000011,TXP000536,Price Below Minimum,385.37,385.37,ADV016,MGR004,Approved,2025-10-16T17:18:06,2025-10-16T17:41:06,,Standard manager-approved F&I pricing exception
+EXC000012,TXP000663,Price Below Minimum,1060.29,1060.29,ADV022,MGR005,Approved,2025-10-20T17:12:48,2025-10-20T17:51:48,,Standard manager-approved F&I pricing exception
+EXC000013,TXP000776,Price Below Minimum,421.37,421.37,ADV022,MGR005,Approved,2025-10-24T17:55:36,2025-10-24T18:27:36,,Standard manager-approved F&I pricing exception
+EXC000014,TXP000777,Price Above Threshold,1039.29,1039.29,ADV022,MGR005,Approved,2025-10-24T17:55:36,2025-10-24T18:09:36,,Standard manager-approved F&I pricing exception
+EXC000015,TXP000870,Price Above Threshold,3653.06,3653.06,ADV022,MGR005,Approved,2025-10-27T18:00:27,2025-10-27T18:40:27,,Standard manager-approved F&I pricing exception
+EXC000016,TXP001003,Price Below Minimum,1069.67,1069.67,ADV001,MGR001,Approved,2025-10-31T12:16:44,2025-10-31T12:40:44,,Standard manager-approved F&I pricing exception
+EXC000017,TXP001039,Price Below Minimum,387.12,387.12,ADV015,MGR003,Approved,2025-11-01T15:01:07,2025-11-01T15:19:07,,Standard manager-approved F&I pricing exception
+EXC000018,TXP001066,Price Below Minimum,331.52,331.52,ADV018,MGR004,Approved,2025-11-02T11:20:36,2025-11-02T11:43:36,,Standard manager-approved F&I pricing exception
+EXC000019,TXP001138,Price Below Minimum,367.08,367.08,ADV009,MGR002,Approved,2025-11-04T12:33:08,2025-11-04T13:12:08,,Standard manager-approved F&I pricing exception
+EXC000020,TXP001166,Price Below Minimum,397.58,397.58,ADV015,MGR003,Approved,2025-11-05T09:23:49,2025-11-05T10:04:49,,Standard manager-approved F&I pricing exception
+EXC000021,TXP001305,Price Above Threshold,1134.22,1134.22,ADV014,MGR003,Approved,2025-11-09T10:14:39,2025-11-09T10:26:39,,Standard manager-approved F&I pricing exception
+EXC000022,TXP001329,Price Above Threshold,3595.62,3595.62,ADV025,MGR005,Approved,2025-11-09T17:29:07,2025-11-09T17:56:07,,Standard manager-approved F&I pricing exception
+EXC000023,TXP001344,Price Below Minimum,418.46,418.46,ADV005,MGR001,Approved,2025-11-10T10:52:20,2025-11-10T11:00:20,,Standard manager-approved F&I pricing exception
+EXC000024,TXP001390,Price Above Threshold,3401.42,3401.42,ADV017,MGR004,Approved,2025-11-11T15:55:28,2025-11-11T16:25:28,,Standard manager-approved F&I pricing exception
+EXC000025,TXP001440,Price Below Minimum,1035.87,1035.87,ADV002,MGR001,Approved,2025-11-13T11:31:40,2025-11-13T11:41:40,,Standard manager-approved F&I pricing exception
+EXC000026,TXP001521,Price Above Threshold,1043.83,1043.83,ADV006,MGR002,Approved,2025-11-14T18:58:12,2025-11-14T19:23:12,,Standard manager-approved F&I pricing exception
+EXC000027,TXP001615,Price Above Threshold,3614.06,3614.06,ADV022,MGR005,Approved,2025-11-17T15:51:12,2025-11-17T16:33:12,,Standard manager-approved F&I pricing exception
+EXC000028,TXP001725,Price Above Threshold,1197.20,1197.20,ADV022,MGR005,Approved,2025-11-21T10:31:30,2025-11-21T10:55:30,,Standard manager-approved F&I pricing exception
+EXC000029,TXP001757,Price Below Minimum,1109.26,1109.26,ADV025,MGR005,Approved,2025-11-21T18:20:55,2025-11-21T18:29:55,,Standard manager-approved F&I pricing exception
+EXC000030,TXP001840,Price Above Threshold,1095.06,1095.06,ADV022,MGR005,Approved,2025-11-23T16:51:35,2025-11-23T17:29:35,,Standard manager-approved F&I pricing exception
+EXC000031,TXP001945,Price Below Minimum,363.38,363.38,ADV012,MGR003,Approved,2025-11-26T18:25:04,2025-11-26T18:49:04,,Standard manager-approved F&I pricing exception
+EXC000032,TXP001977,Price Below Minimum,1078.11,1078.11,ADV024,MGR005,Approved,2025-11-27T16:07:24,2025-11-27T16:42:24,,Standard manager-approved F&I pricing exception
+EXC000033,TXP001998,Price Below Minimum,382.75,382.75,ADV022,MGR005,Approved,2025-11-28T11:12:02,2025-11-28T11:42:02,,Standard manager-approved F&I pricing exception
+EXC000034,TXP002125,Price Below Minimum,1050.14,1050.14,ADV008,MGR002,Approved,2025-12-01T18:34:44,2025-12-01T18:50:44,,Standard manager-approved F&I pricing exception
+EXC000035,TXP002238,Price Below Minimum,376.61,376.61,ADV021,MGR005,Approved,2025-12-05T09:31:58,2025-12-05T09:45:58,,Standard manager-approved F&I pricing exception
+EXC000036,TXP002306,Price Below Minimum,347.67,347.67,ADV004,MGR001,Approved,2025-12-07T17:25:44,2025-12-07T18:00:44,,Standard manager-approved F&I pricing exception
+EXC000037,TXP002518,Price Below Minimum,1117.07,1117.07,ADV022,MGR005,Approved,2025-12-14T19:58:47,2025-12-14T20:28:47,,Standard manager-approved F&I pricing exception
+EXC000038,TXP002541,Price Below Minimum,353.41,353.41,ADV006,MGR002,Approved,2025-12-15T18:06:41,2025-12-15T18:22:41,,Standard manager-approved F&I pricing exception
+EXC000039,TXP002589,Price Above Threshold,1059.79,1059.79,ADV007,MGR002,Approved,2025-12-17T14:04:17,2025-12-17T14:35:17,,Standard manager-approved F&I pricing exception
+EXC000040,TXP002597,Price Above Threshold,3312.71,3312.71,ADV018,MGR004,Approved,2025-12-17T14:45:56,2025-12-17T15:10:56,,Standard manager-approved F&I pricing exception
+EXC000041,TXP002600,Price Above Threshold,1135.94,1135.94,ADV008,MGR002,Approved,2025-12-17T15:13:57,2025-12-17T15:36:57,,Standard manager-approved F&I pricing exception
+EXC000042,TXP002662,Price Above Threshold,1177.10,1177.10,ADV022,MGR005,Approved,2025-12-19T12:54:03,2025-12-19T13:37:03,,Standard manager-approved F&I pricing exception
+EXC000043,TXP002668,Price Below Minimum,1035.96,1035.96,ADV017,MGR004,Approved,2025-12-19T15:58:57,2025-12-19T16:19:57,,Standard manager-approved F&I pricing exception
+EXC000044,TXP002747,Price Below Minimum,449.33,449.33,ADV022,MGR005,Approved,2025-12-21T17:58:16,2025-12-21T18:06:16,,Standard manager-approved F&I pricing exception
+EXC000045,TXP002840,Price Above Threshold,3715.35,3715.35,ADV004,MGR001,Approved,2025-12-24T17:59:51,2025-12-24T18:14:51,,Standard manager-approved F&I pricing exception
+EXC000046,TXP002844,Price Below Minimum,396.29,396.29,ADV016,MGR004,Approved,2025-12-24T18:07:12,2025-12-24T18:19:12,,Standard manager-approved F&I pricing exception
+EXC000047,TXP002969,Price Above Threshold,967.32,967.32,ADV006,MGR002,Approved,2025-12-28T16:46:12,2025-12-28T17:27:12,,Standard manager-approved F&I pricing exception
+EXC000048,TXP002983,Price Above Threshold,944.56,944.56,ADV018,MGR004,Approved,2025-12-29T11:44:52,2025-12-29T12:15:52,,Standard manager-approved F&I pricing exception
+EXC000049,TXP003024,Price Above Threshold,1178.69,1178.69,ADV001,MGR001,Approved,2025-12-30T19:22:27,2025-12-30T19:46:27,,Standard manager-approved F&I pricing exception
+EXC000050,TXP003159,Price Below Minimum,440.50,440.50,ADV001,MGR001,Approved,2026-01-05T09:21:52,2026-01-05T09:30:52,,Standard manager-approved F&I pricing exception
+EXC000051,TXP003205,Price Below Minimum,1007.51,1007.51,ADV006,MGR002,Approved,2026-01-06T19:23:47,2026-01-06T19:36:47,,Standard manager-approved F&I pricing exception
+EXC000052,TXP003211,Price Above Threshold,1159.39,1159.39,ADV001,MGR001,Approved,2026-01-07T12:06:29,2026-01-07T12:45:29,,Standard manager-approved F&I pricing exception
+EXC000053,TXP003310,Price Above Threshold,1116.12,1116.12,ADV003,MGR001,Approved,2026-01-09T13:09:26,2026-01-09T13:23:26,,Standard manager-approved F&I pricing exception
+EXC000054,TXP003397,Price Below Minimum,413.04,413.04,ADV005,MGR001,Approved,2026-01-11T10:57:48,2026-01-11T11:20:48,,Standard manager-approved F&I pricing exception
+EXC000055,TXP003426,Price Above Threshold,1182.86,1182.86,ADV022,MGR005,Approved,2026-01-11T17:14:48,2026-01-11T17:52:48,,Standard manager-approved F&I pricing exception
+EXC000056,TXP003427,Price Above Threshold,3572.66,3572.66,ADV022,MGR005,Approved,2026-01-11T17:14:48,2026-01-11T17:47:48,,Standard manager-approved F&I pricing exception
+EXC000057,TXP003430,Price Below Minimum,427.34,427.34,ADV002,MGR001,Approved,2026-01-11T19:22:59,2026-01-11T19:36:59,,Standard manager-approved F&I pricing exception
+EXC000058,TXP003485,Price Above Threshold,1053.02,1053.02,ADV014,MGR003,Approved,2026-01-13T16:40:16,2026-01-13T17:14:16,,Standard manager-approved F&I pricing exception
+EXC000059,TXP003491,Price Above Threshold,1039.76,1039.76,ADV022,MGR005,Approved,2026-01-14T09:16:23,2026-01-14T09:38:23,,Standard manager-approved F&I pricing exception
+EXC000060,TXP003512,Price Above Threshold,1183.89,1183.89,ADV004,MGR001,Approved,2026-01-14T17:32:52,2026-01-14T17:54:52,,Standard manager-approved F&I pricing exception
+EXC000061,TXP003585,Price Below Minimum,414.28,414.28,ADV003,MGR001,Approved,2026-01-16T15:46:59,2026-01-16T16:07:59,,Standard manager-approved F&I pricing exception
+EXC000062,TXP003625,Price Above Threshold,3425.53,3425.53,ADV006,MGR002,Approved,2026-01-17T13:31:09,2026-01-17T13:48:09,,Standard manager-approved F&I pricing exception
+EXC000063,TXP003637,Price Below Minimum,359.23,359.23,ADV001,MGR001,Approved,2026-01-17T14:46:40,2026-01-17T15:11:40,,Standard manager-approved F&I pricing exception
+EXC000064,TXP003675,Price Above Threshold,1125.12,1125.12,ADV021,MGR005,Approved,2026-01-18T15:34:19,2026-01-18T15:57:19,,Standard manager-approved F&I pricing exception
+EXC000065,TXP003698,Price Above Threshold,1033.59,1033.59,ADV006,MGR002,Approved,2026-01-19T09:33:13,2026-01-19T10:02:13,,Standard manager-approved F&I pricing exception
+EXC000066,TXP003746,Price Above Threshold,1145.20,1145.20,ADV022,MGR005,Approved,2026-01-20T11:08:16,2026-01-20T11:37:16,,Standard manager-approved F&I pricing exception
+EXC000067,TXP003753,Price Above Threshold,1150.15,1150.15,ADV022,MGR005,Approved,2026-01-20T13:42:03,2026-01-20T14:26:03,,Standard manager-approved F&I pricing exception
+EXC000068,TXP003763,Price Below Minimum,461.22,461.22,ADV022,MGR005,Approved,2026-01-21T13:34:19,2026-01-21T13:55:19,,Standard manager-approved F&I pricing exception
+EXC000069,TXP003765,Price Above Threshold,3481.13,3481.13,ADV022,MGR005,Approved,2026-01-21T14:23:22,2026-01-21T14:51:22,,Standard manager-approved F&I pricing exception
+EXC000070,TXP003766,Price Above Threshold,1198.24,1198.24,ADV022,MGR005,Approved,2026-01-21T14:23:22,2026-01-21T14:51:22,,Standard manager-approved F&I pricing exception
+EXC000071,TXP003844,Price Above Threshold,1208.41,1208.41,ADV022,MGR005,Approved,2026-01-24T11:47:44,2026-01-24T12:17:44,,Standard manager-approved F&I pricing exception
+EXC000072,TXP003886,Price Above Threshold,3666.90,3666.90,ADV021,MGR005,Approved,2026-01-25T10:29:43,2026-01-25T11:12:43,,Standard manager-approved F&I pricing exception
+EXC000073,TXP003938,Price Above Threshold,1013.23,1013.23,ADV014,MGR003,Approved,2026-01-27T10:18:49,2026-01-27T10:38:49,,Standard manager-approved F&I pricing exception
+EXC000074,TXP004080,Price Above Threshold,1100.97,1100.97,ADV022,MGR005,Approved,2026-01-31T16:38:30,2026-01-31T17:17:30,,Standard manager-approved F&I pricing exception
+EXC000075,TXP004089,Price Below Minimum,1089.99,1089.99,ADV003,MGR001,Approved,2026-01-31T17:34:21,2026-01-31T18:18:21,,Standard manager-approved F&I pricing exception
+EXC000076,TXP004304,Price Above Threshold,1094.34,1094.34,ADV002,MGR001,Approved,2026-02-08T14:33:49,2026-02-08T15:08:49,,Standard manager-approved F&I pricing exception
+EXC000077,TXP004309,Price Above Threshold,1001.30,1001.30,ADV016,MGR004,Approved,2026-02-08T16:56:01,2026-02-08T17:17:01,,Standard manager-approved F&I pricing exception
+EXC000078,TXP004325,Price Above Threshold,3456.30,3456.30,ADV012,MGR003,Approved,2026-02-08T19:55:48,2026-02-08T20:24:48,,Standard manager-approved F&I pricing exception
+EXC000079,TXP004397,Price Below Minimum,372.82,372.82,ADV022,MGR005,Approved,2026-02-10T17:16:40,2026-02-10T17:27:40,,Standard manager-approved F&I pricing exception
+EXC000080,TXP004466,Price Above Threshold,3744.99,3744.99,ADV022,MGR005,Approved,2026-02-13T12:35:43,2026-02-13T12:43:43,,Standard manager-approved F&I pricing exception
+EXC000081,TXP004541,Price Above Threshold,915.62,915.62,ADV020,MGR004,Approved,2026-02-16T12:22:33,2026-02-16T12:32:33,,Standard manager-approved F&I pricing exception
+EXC000082,TXP004587,Price Above Threshold,3297.78,3297.78,ADV017,MGR004,Approved,2026-02-17T17:28:22,2026-02-17T17:40:22,,Standard manager-approved F&I pricing exception
+EXC000083,TXP004621,Price Above Threshold,3448.73,3448.73,ADV011,MGR003,Approved,2026-02-18T19:07:46,2026-02-18T19:38:46,,Standard manager-approved F&I pricing exception
+EXC000084,TXP004670,Price Below Minimum,1033.83,1033.83,ADV006,MGR002,Approved,2026-02-20T11:45:32,2026-02-20T12:06:32,,Standard manager-approved F&I pricing exception
+EXC000085,TXP004697,Price Below Minimum,426.87,426.87,ADV022,MGR005,Approved,2026-02-20T18:04:14,2026-02-20T18:26:14,,Standard manager-approved F&I pricing exception
+EXC000086,TXP004706,Price Below Minimum,1037.25,1037.25,ADV008,MGR002,Approved,2026-02-21T11:16:00,2026-02-21T11:48:00,,Standard manager-approved F&I pricing exception
+EXC000087,TXP004794,Price Above Threshold,1173.22,1173.22,ADV022,MGR005,Approved,2026-02-23T16:09:18,2026-02-23T16:18:18,,Standard manager-approved F&I pricing exception
+EXC000088,TXP004814,Price Above Threshold,1109.71,1109.71,ADV024,MGR005,Approved,2026-02-23T18:34:35,2026-02-23T19:02:35,,Standard manager-approved F&I pricing exception
+EXC000089,TXP004815,Price Above Threshold,3448.60,3448.60,ADV021,MGR005,Approved,2026-02-23T18:50:02,2026-02-23T19:19:02,,Standard manager-approved F&I pricing exception
+EXC000090,TXP004863,Price Above Threshold,1107.78,1107.78,ADV017,MGR004,Approved,2026-02-25T10:39:42,2026-02-25T11:00:42,,Standard manager-approved F&I pricing exception
+EXC000091,TXP004930,Price Above Threshold,3240.42,3240.42,ADV011,MGR003,Approved,2026-02-27T13:39:08,2026-02-27T14:00:08,,Standard manager-approved F&I pricing exception
+EXC000092,TXP004968,Price Above Threshold,3493.66,3493.66,ADV022,MGR005,Approved,2026-02-28T11:55:42,2026-02-28T12:04:42,,Standard manager-approved F&I pricing exception
+EXC000093,TXP005008,Price Above Threshold,1005.55,1005.55,ADV016,MGR004,Approved,2026-03-01T18:18:18,2026-03-01T18:30:18,,Standard manager-approved F&I pricing exception
+EXC000094,TXP005152,Price Above Threshold,3514.67,3514.67,ADV023,MGR005,Approved,2026-03-05T17:06:12,2026-03-05T17:49:12,,Standard manager-approved F&I pricing exception
+EXC000095,TXP005256,Price Below Minimum,421.09,421.09,ADV001,MGR001,Approved,2026-03-09T16:11:28,2026-03-09T16:19:28,,Standard manager-approved F&I pricing exception
+EXC000096,TXP005262,Price Below Minimum,1051.99,1051.99,ADV022,MGR005,Approved,2026-03-09T19:21:13,2026-03-09T19:48:13,,Standard manager-approved F&I pricing exception
+EXC000097,TXP005263,Price Above Threshold,1013.95,1013.95,ADV022,MGR005,Approved,2026-03-09T19:21:13,2026-03-09T19:43:13,,Standard manager-approved F&I pricing exception
+EXC000098,TXP005265,Price Below Minimum,397.76,397.76,ADV022,MGR005,Approved,2026-03-09T19:21:13,2026-03-09T19:40:13,,Standard manager-approved F&I pricing exception
+EXC000099,TXP005301,Price Above Threshold,1166.80,1166.80,ADV008,MGR002,Approved,2026-03-10T15:59:34,2026-03-10T16:44:34,,Standard manager-approved F&I pricing exception
+EXC000100,TXP005318,Price Above Threshold,1157.96,1157.96,ADV004,MGR001,Approved,2026-03-11T09:56:42,2026-03-11T10:10:42,,Standard manager-approved F&I pricing exception
+EXC000101,TXP005325,Price Below Minimum,419.35,419.35,ADV003,MGR001,Approved,2026-03-11T10:11:26,2026-03-11T10:48:26,,Standard manager-approved F&I pricing exception
+EXC000102,TXP005327,Price Above Threshold,1117.10,1117.10,ADV022,MGR005,Approved,2026-03-11T11:38:32,2026-03-11T11:52:32,,Standard manager-approved F&I pricing exception
+EXC000103,TXP005406,Price Below Minimum,438.40,438.40,ADV023,MGR005,Approved,2026-03-13T09:32:07,2026-03-13T09:48:07,,Standard manager-approved F&I pricing exception
+EXC000104,TXP005450,Price Below Minimum,352.42,352.42,ADV010,MGR002,Approved,2026-03-14T15:15:36,2026-03-14T15:53:36,,Standard manager-approved F&I pricing exception
+EXC000105,TXP005465,Price Below Minimum,408.84,408.84,ADV005,MGR001,Approved,2026-03-15T10:33:09,2026-03-15T10:43:09,,Standard manager-approved F&I pricing exception
+EXC000106,TXP005587,Price Below Minimum,1105.27,1105.27,ADV003,MGR001,Approved,2026-03-19T12:21:33,2026-03-19T12:47:33,,Standard manager-approved F&I pricing exception
+EXC000107,TXP005619,Price Below Minimum,328.28,328.28,ADV014,MGR003,Approved,2026-03-20T10:46:44,2026-03-20T11:30:44,,Standard manager-approved F&I pricing exception
+EXC000108,TXP005626,Price Above Threshold,1084.43,1084.43,ADV020,MGR004,Approved,2026-03-20T12:30:29,2026-03-20T12:57:29,,Standard manager-approved F&I pricing exception
+EXC000109,TXP005682,Price Below Minimum,1027.65,1027.65,ADV003,MGR001,Approved,2026-03-21T16:45:03,2026-03-21T17:12:03,,Standard manager-approved F&I pricing exception
+EXC000110,TXP005719,Price Above Threshold,1094.76,1094.76,ADV018,MGR004,Approved,2026-03-22T16:16:51,2026-03-22T16:31:51,,Standard manager-approved F&I pricing exception
+EXC000111,TXP005767,Price Above Threshold,1141.30,1141.30,ADV015,MGR003,Approved,2026-03-23T14:06:11,2026-03-23T14:14:11,,Standard manager-approved F&I pricing exception
+EXC000112,TXP005790,Price Above Threshold,3545.34,3545.34,ADV004,MGR001,Approved,2026-03-24T11:25:55,2026-03-24T12:01:55,,Standard manager-approved F&I pricing exception
+EXC000113,TXP005952,Price Below Minimum,1122.32,1122.32,ADV022,MGR005,Approved,2026-03-30T17:07:34,2026-03-30T17:48:34,,Standard manager-approved F&I pricing exception
+EXC000114,TXP005990,Price Above Threshold,1138.71,1138.71,ADV009,MGR002,Approved,2026-03-31T16:52:03,2026-03-31T17:21:03,,Standard manager-approved F&I pricing exception
+EXC000115,TXP006017,Price Below Minimum,413.43,413.43,ADV013,MGR003,Approved,2026-04-01T14:53:23,2026-04-01T15:18:23,,Standard manager-approved F&I pricing exception
+EXC000116,TXP006033,Price Above Threshold,1219.01,1219.01,ADV005,MGR001,Approved,2026-04-02T10:39:49,2026-04-02T11:07:49,,Standard manager-approved F&I pricing exception
+EXC000117,TXP006064,Price Above Threshold,3945.75,3945.75,ADV025,MGR005,Approved,2026-04-03T10:33:27,2026-04-03T10:46:27,,Standard manager-approved F&I pricing exception
+EXC000118,TXP006081,Price Above Threshold,1203.56,1203.56,ADV021,MGR005,Approved,2026-04-03T16:04:41,2026-04-03T16:30:41,,Standard manager-approved F&I pricing exception
+EXC000119,TXP006140,Price Above Threshold,1211.11,1211.11,ADV007,MGR002,Approved,2026-04-05T11:59:15,2026-04-05T12:10:15,,Standard manager-approved F&I pricing exception
+EXC000120,TXP006144,Price Above Threshold,1242.10,1242.10,ADV022,MGR005,Approved,2026-04-05T12:36:51,2026-04-05T13:02:51,,Standard manager-approved F&I pricing exception
+EXC000121,TXP006171,Price Above Threshold,1154.22,1154.22,ADV003,MGR001,Approved,2026-04-06T14:41:42,2026-04-06T14:54:42,,Standard manager-approved F&I pricing exception
+EXC000122,TXP006185,Price Below Minimum,1126.96,1126.96,ADV004,MGR001,Approved,2026-04-07T11:08:07,2026-04-07T11:33:07,,Standard manager-approved F&I pricing exception
+EXC000123,TXP006214,Price Below Minimum,397.44,397.44,ADV015,MGR003,Approved,2026-04-07T16:47:52,2026-04-07T17:24:52,,Standard manager-approved F&I pricing exception
+EXC000124,TXP006242,Price Below Minimum,409.39,409.39,ADV022,MGR005,Approved,2026-04-09T09:41:52,2026-04-09T10:25:52,,Standard manager-approved F&I pricing exception
+EXC000125,TXP006264,Price Below Minimum,440.20,440.20,ADV002,MGR001,Approved,2026-04-09T16:56:54,2026-04-09T17:04:54,,Standard manager-approved F&I pricing exception
+EXC000126,TXP006327,Price Below Minimum,367.21,367.21,ADV019,MGR004,Approved,2026-04-12T13:48:19,2026-04-12T14:19:19,,Standard manager-approved F&I pricing exception
+EXC000127,TXP006346,Price Above Threshold,3569.61,3569.61,ADV005,MGR001,Approved,2026-04-12T17:34:47,2026-04-12T17:51:47,,Standard manager-approved F&I pricing exception
+EXC000128,TXP006374,Price Above Threshold,3645.29,3645.29,ADV022,MGR005,Approved,2026-04-14T12:50:07,2026-04-14T13:03:07,,Standard manager-approved F&I pricing exception
+EXC000129,TXP006390,Price Below Minimum,404.39,404.39,ADV014,MGR003,Approved,2026-04-14T16:56:05,2026-04-14T17:17:05,,Standard manager-approved F&I pricing exception
+EXC000130,TXP006424,Price Above Threshold,1195.16,1195.16,ADV001,MGR001,Approved,2026-04-15T13:34:05,2026-04-15T13:44:05,,Standard manager-approved F&I pricing exception
+EXC000131,TXP006458,Price Above Threshold,1057.31,1057.31,ADV001,MGR001,Approved,2026-04-16T14:29:50,2026-04-16T14:50:50,,Standard manager-approved F&I pricing exception
+EXC000132,TXP006560,Price Above Threshold,1323.53,1323.53,ADV012,MGR003,Approved,2026-04-19T11:38:09,2026-04-19T11:47:09,,Standard manager-approved F&I pricing exception
+EXC000133,TXP006577,Price Above Threshold,1224.96,1224.96,ADV015,MGR003,Approved,2026-04-20T09:19:17,2026-04-20T09:53:17,,Standard manager-approved F&I pricing exception
+EXC000134,TXP006586,Price Above Threshold,1364.09,1364.09,ADV022,MGR005,Approved,2026-04-20T12:04:25,2026-04-20T12:16:25,,Standard manager-approved F&I pricing exception
+EXC000135,TXP006614,Price Below Minimum,440.04,440.04,ADV003,MGR001,Approved,2026-04-21T10:30:18,2026-04-21T10:47:18,,Standard manager-approved F&I pricing exception
+EXC000136,TXP006620,Price Above Threshold,1023.54,1023.54,ADV009,MGR002,Approved,2026-04-21T10:46:56,2026-04-21T11:26:56,,Standard manager-approved F&I pricing exception
+EXC000137,TXP006643,Price Below Minimum,404.75,404.75,ADV017,MGR004,Approved,2026-04-21T15:23:17,2026-04-21T16:05:17,,Standard manager-approved F&I pricing exception
+EXC000138,TXP006658,Price Above Threshold,3930.81,3930.81,ADV022,MGR005,Approved,2026-04-21T17:55:10,2026-04-21T18:29:10,,Standard manager-approved F&I pricing exception
+EXC000139,TXP006682,Price Above Threshold,1038.28,1038.28,ADV018,MGR004,Approved,2026-04-22T14:25:10,2026-04-22T15:06:10,,Standard manager-approved F&I pricing exception
+EXC000140,TXP006820,Price Above Threshold,1339.26,1339.26,ADV022,MGR005,Approved,2026-04-27T13:52:26,2026-04-27T14:27:26,,Standard manager-approved F&I pricing exception
+EXC000141,TXP006840,Price Below Minimum,429.47,429.47,ADV003,MGR001,Approved,2026-04-28T10:06:24,2026-04-28T10:48:24,,Standard manager-approved F&I pricing exception
+EXC000142,TXP006901,Price Above Threshold,1035.18,1035.18,ADV020,MGR004,Approved,2026-04-30T10:13:25,2026-04-30T10:30:25,,Standard manager-approved F&I pricing exception
+EXC000143,TXP006966,Price Below Minimum,373.30,373.30,ADV022,MGR005,Approved,2026-05-01T13:05:55,2026-05-01T13:46:55,,Standard manager-approved F&I pricing exception
+EXC000144,TXP006987,Price Below Minimum,1128.10,1128.10,ADV022,MGR005,Approved,2026-05-02T11:06:01,2026-05-02T11:16:01,,Standard manager-approved F&I pricing exception
+EXC000145,TXP006988,Price Below Minimum,436.34,436.34,ADV022,MGR005,Approved,2026-05-02T11:06:01,2026-05-02T11:30:01,,Standard manager-approved F&I pricing exception
+EXC000146,TXP006999,Price Above Threshold,1106.31,1106.31,ADV011,MGR003,Approved,2026-05-02T13:01:57,2026-05-02T13:38:57,,Standard manager-approved F&I pricing exception
+EXC000147,TXP007015,Price Above Threshold,1173.45,1173.45,ADV013,MGR003,Approved,2026-05-02T19:28:16,2026-05-02T19:46:16,,Standard manager-approved F&I pricing exception
+EXC000148,TXP007025,Price Below Minimum,369.57,369.57,ADV007,MGR002,Approved,2026-05-03T10:25:46,2026-05-03T10:34:46,,Standard manager-approved F&I pricing exception
+EXC000149,TXP007041,Price Below Minimum,375.67,375.67,ADV018,MGR004,Approved,2026-05-04T09:22:59,2026-05-04T09:36:59,,Standard manager-approved F&I pricing exception
+EXC000150,TXP007047,Price Below Minimum,461.67,461.67,ADV004,MGR001,Approved,2026-05-04T10:22:01,2026-05-04T10:52:01,,Standard manager-approved F&I pricing exception
+EXC000151,TXP007080,Price Above Threshold,1102.74,1102.74,ADV014,MGR003,Approved,2026-05-05T15:30:33,2026-05-05T15:42:33,,Standard manager-approved F&I pricing exception
+EXC000152,TXP007093,Price Below Minimum,433.81,433.81,ADV022,MGR005,Approved,2026-05-06T09:45:43,2026-05-06T10:20:43,,Standard manager-approved F&I pricing exception
+EXC000153,TXP007264,Price Below Minimum,451.73,451.73,ADV001,MGR001,Approved,2026-05-11T11:41:26,2026-05-11T11:59:26,,Standard manager-approved F&I pricing exception
+EXC000154,TXP007282,Price Above Threshold,1156.69,1156.69,ADV012,MGR003,Approved,2026-05-11T15:10:20,2026-05-11T15:52:20,,Standard manager-approved F&I pricing exception
+EXC000155,TXP007295,Price Below Minimum,431.95,431.95,ADV022,MGR005,Approved,2026-05-11T16:57:50,2026-05-11T17:21:50,,Standard manager-approved F&I pricing exception
+EXC000156,TXP007346,Price Below Minimum,447.90,447.90,ADV007,MGR002,Approved,2026-05-12T15:57:41,2026-05-12T16:26:41,,Standard manager-approved F&I pricing exception
+EXC000157,TXP007376,Price Below Minimum,401.90,401.90,ADV008,MGR002,Approved,2026-05-13T13:18:20,2026-05-13T13:31:20,,Standard manager-approved F&I pricing exception
+EXC000158,TXP007438,Price Below Minimum,387.88,387.88,ADV005,MGR001,Approved,2026-05-15T13:30:27,2026-05-15T13:53:27,,Standard manager-approved F&I pricing exception
+EXC000159,TXP007451,Price Below Minimum,1058.62,1058.62,ADV022,MGR005,Approved,2026-05-15T17:27:42,2026-05-15T17:55:42,,Standard manager-approved F&I pricing exception
+EXC000160,TXP007454,Price Above Threshold,1353.12,1353.12,ADV022,MGR005,Approved,2026-05-15T17:27:42,2026-05-15T18:03:42,,Standard manager-approved F&I pricing exception
+EXC000161,TXP007505,Price Above Threshold,1220.86,1220.86,ADV023,MGR005,Approved,2026-05-17T11:09:30,2026-05-17T11:23:30,,Standard manager-approved F&I pricing exception
+EXC000162,TXP007567,Price Above Threshold,1150.05,1150.05,ADV012,MGR003,Approved,2026-05-18T16:33:50,2026-05-18T16:48:50,,Standard manager-approved F&I pricing exception
+EXC000163,TXP007689,Price Above Threshold,1002.17,1002.17,ADV010,MGR002,Approved,2026-05-22T18:56:30,2026-05-22T19:22:30,,Standard manager-approved F&I pricing exception
+EXC000164,TXP007744,Price Above Threshold,1117.67,1117.67,ADV015,MGR003,Approved,2026-05-24T10:35:50,2026-05-24T10:47:50,,Standard manager-approved F&I pricing exception
+EXC000165,TXP007774,Price Below Minimum,404.51,404.51,ADV023,MGR005,Approved,2026-05-25T12:29:47,2026-05-25T13:01:47,,Standard manager-approved F&I pricing exception
+EXC000166,TXP007778,Price Above Threshold,1225.28,1225.28,ADV022,MGR005,Approved,2026-05-25T13:44:35,2026-05-25T14:04:35,,Standard manager-approved F&I pricing exception
+EXC000167,TXP007779,Price Above Threshold,1331.75,1331.75,ADV022,MGR005,Approved,2026-05-25T13:44:35,2026-05-25T14:24:35,,Standard manager-approved F&I pricing exception
+EXC000168,TXP007833,Price Above Threshold,3520.05,3520.05,ADV002,MGR001,Approved,2026-05-26T19:44:13,2026-05-26T20:12:13,,Standard manager-approved F&I pricing exception
+EXC000169,TXP007834,Price Above Threshold,1177.06,1177.06,ADV002,MGR001,Approved,2026-05-26T19:44:13,2026-05-26T19:56:13,,Standard manager-approved F&I pricing exception
+EXC000170,TXP007837,Price Below Minimum,439.23,439.23,ADV002,MGR001,Approved,2026-05-26T19:44:13,2026-05-26T19:53:13,,Standard manager-approved F&I pricing exception
+EXC000171,TXP007843,Price Above Threshold,3672.89,3672.89,ADV015,MGR003,Approved,2026-05-27T11:31:52,2026-05-27T12:06:52,,Standard manager-approved F&I pricing exception
+EXC000172,TXP007860,Price Above Threshold,1265.75,1265.75,ADV019,MGR004,Approved,2026-05-27T13:14:40,2026-05-27T13:22:40,,Standard manager-approved F&I pricing exception
+EXC000173,TXP007943,Price Above Threshold,1083.22,1083.22,ADV012,MGR003,Approved,2026-05-29T16:12:19,2026-05-29T16:24:19,,Standard manager-approved F&I pricing exception
+EXC000174,TXP008011,Price Above Threshold,1202.76,1202.76,ADV022,MGR005,Approved,2026-05-31T10:19:23,2026-05-31T10:54:23,,Standard manager-approved F&I pricing exception
+EXC000175,TXP008022,Price Above Threshold,1200.70,1200.70,ADV022,MGR005,Approved,2026-05-31T14:28:59,2026-05-31T14:57:59,,Standard manager-approved F&I pricing exception
+EXC000176,TXP008044,Price Above Threshold,1258.95,1258.95,ADV014,MGR003,Approved,2026-06-01T11:31:45,2026-06-01T12:04:45,,Standard manager-approved F&I pricing exception
+EXC000177,TXP008053,Price Above Threshold,1131.56,1131.56,ADV022,MGR005,Approved,2026-06-01T16:03:13,2026-06-01T16:29:13,,Standard manager-approved F&I pricing exception
+EXC000178,TXP008057,Price Below Minimum,448.06,448.06,ADV007,MGR002,Approved,2026-06-01T16:56:36,2026-06-01T17:41:36,,Standard manager-approved F&I pricing exception
+EXC000179,TXP008086,Price Below Minimum,395.33,395.33,ADV020,MGR004,Approved,2026-06-02T13:37:37,2026-06-02T14:08:37,,Standard manager-approved F&I pricing exception
+EXC000180,TXP008094,Price Below Minimum,404.80,404.80,ADV015,MGR003,Approved,2026-06-02T18:05:20,2026-06-02T18:22:20,,Standard manager-approved F&I pricing exception
+EXC000181,TXP008143,Price Below Minimum,406.86,406.86,ADV012,MGR003,Approved,2026-06-04T09:06:32,2026-06-04T09:17:32,,Standard manager-approved F&I pricing exception
+EXC000182,TXP008175,Price Below Minimum,423.99,423.99,ADV004,MGR001,Approved,2026-06-04T19:08:22,2026-06-04T19:36:22,,Standard manager-approved F&I pricing exception
+EXC000183,TXP008200,Price Above Threshold,1280.01,1280.01,ADV016,MGR004,Approved,2026-06-05T17:12:22,2026-06-05T17:38:22,,Standard manager-approved F&I pricing exception
+EXC000184,TXP008233,Price Below Minimum,406.54,406.54,ADV004,MGR001,Approved,2026-06-06T15:56:01,2026-06-06T16:05:01,,Standard manager-approved F&I pricing exception
+EXC000185,TXP008245,Price Above Threshold,3345.54,3345.54,ADV011,MGR003,Approved,2026-06-06T18:21:33,2026-06-06T19:00:33,,Standard manager-approved F&I pricing exception
+EXC000186,TXP008277,Price Above Threshold,1225.17,1225.17,ADV015,MGR003,Approved,2026-06-07T10:24:40,2026-06-07T10:44:40,,Standard manager-approved F&I pricing exception
+EXC000187,TXP008299,Price Above Threshold,1131.24,1131.24,ADV012,MGR003,Approved,2026-06-07T18:03:19,2026-06-07T18:35:19,,Standard manager-approved F&I pricing exception
+EXC000188,TXP008330,Price Above Threshold,1157.12,1157.12,ADV014,MGR003,Approved,2026-06-08T12:20:46,2026-06-08T12:41:46,,Standard manager-approved F&I pricing exception
+EXC000189,TXP008334,Price Above Threshold,1204.33,1204.33,ADV002,MGR001,Approved,2026-06-08T12:29:37,2026-06-08T12:55:37,,Standard manager-approved F&I pricing exception
+EXC000190,TXP008343,Price Above Threshold,3757.53,3757.53,ADV025,MGR005,Approved,2026-06-08T16:27:34,2026-06-08T16:38:34,,Standard manager-approved F&I pricing exception
+EXC000191,TXP008369,Price Above Threshold,1241.79,1241.79,ADV023,MGR005,Approved,2026-06-10T10:40:13,2026-06-10T11:23:13,,Standard manager-approved F&I pricing exception
+EXC000192,TXP008475,Price Below Minimum,408.52,408.52,ADV011,MGR003,Approved,2026-06-12T16:51:16,2026-06-12T17:32:16,,Standard manager-approved F&I pricing exception
+EXC000193,TXP008537,Price Above Threshold,1406.36,1406.36,ADV022,MGR005,Approved,2026-06-14T16:36:20,2026-06-14T17:11:20,,Standard manager-approved F&I pricing exception
+EXC000194,TXP008593,Price Above Threshold,3837.29,3837.29,ADV022,MGR005,Approved,2026-06-16T14:02:45,2026-06-16T14:36:45,,Standard manager-approved F&I pricing exception
+EXC000195,TXP008712,Price Above Threshold,1245.33,1245.33,ADV011,MGR003,Approved,2026-06-19T14:41:23,2026-06-19T15:11:23,,Standard manager-approved F&I pricing exception
+EXC000196,TXP008723,Price Above Threshold,1131.18,1131.18,ADV005,MGR001,Approved,2026-06-20T09:19:36,2026-06-20T09:38:36,,Standard manager-approved F&I pricing exception
+EXC000197,TXP008781,Price Below Minimum,421.20,421.20,ADV006,MGR002,Approved,2026-06-21T16:39:39,2026-06-21T16:49:39,,Standard manager-approved F&I pricing exception
+EXC000198,TXP008789,Price Above Threshold,1165.31,1165.31,ADV024,MGR005,Approved,2026-06-22T10:15:06,2026-06-22T10:44:06,,Standard manager-approved F&I pricing exception
+EXC000199,TXP008815,Price Below Minimum,1074.84,1074.84,ADV008,MGR002,Approved,2026-06-23T10:43:44,2026-06-23T10:54:44,,Standard manager-approved F&I pricing exception
+EXC000200,TXP008853,Price Above Threshold,1415.69,1415.69,ADV022,MGR005,Approved,2026-06-24T09:06:26,2026-06-24T09:47:26,,Standard manager-approved F&I pricing exception
+EXC000201,TXP008899,Price Above Threshold,3566.43,3566.43,ADV011,MGR003,Approved,2026-06-25T10:37:25,2026-06-25T11:20:25,,Standard manager-approved F&I pricing exception
+EXC000202,TXP009026,Price Above Threshold,1272.42,1272.42,ADV022,MGR005,Approved,2026-06-29T13:42:24,2026-06-29T14:00:24,,Standard manager-approved F&I pricing exception
+EXC000203,TXP009040,Price Above Threshold,3734.61,3734.61,ADV007,MGR002,Approved,2026-06-29T16:10:56,2026-06-29T16:41:56,,Standard manager-approved F&I pricing exception
+EXC000204,TXP009125,Price Below Minimum,379.56,379.56,ADV003,MGR001,Approved,2026-07-01T13:22:37,2026-07-01T13:48:37,,Standard manager-approved F&I pricing exception
+EXC000205,TXP009134,Price Below Minimum,1133.11,1133.11,ADV022,MGR005,Approved,2026-07-01T18:46:14,2026-07-01T19:17:14,,Standard manager-approved F&I pricing exception
+EXC000206,TXP009136,Price Above Threshold,1397.92,1397.92,ADV022,MGR005,Approved,2026-07-01T18:46:14,2026-07-01T19:23:14,,Standard manager-approved F&I pricing exception
+EXC000207,TXP009140,Price Below Minimum,459.51,459.51,ADV022,MGR005,Approved,2026-07-02T14:21:34,2026-07-02T14:43:34,,Standard manager-approved F&I pricing exception
+EXC000208,TXP009145,Price Above Threshold,3677.49,3677.49,ADV022,MGR005,Approved,2026-07-02T16:20:54,2026-07-02T16:33:54,,Standard manager-approved F&I pricing exception
+EXC000209,TXP009147,Price Above Threshold,1397.47,1397.47,ADV022,MGR005,Approved,2026-07-02T16:20:54,2026-07-02T16:33:54,,Standard manager-approved F&I pricing exception
+EXC000210,TXP009152,Price Below Minimum,402.30,402.30,ADV022,MGR005,Approved,2026-07-02T16:49:49,2026-07-02T16:57:49,,Standard manager-approved F&I pricing exception
+EXC000211,TXP009212,Price Above Threshold,3682.22,3682.22,ADV014,MGR003,Approved,2026-07-04T18:21:24,2026-07-04T18:45:24,,Standard manager-approved F&I pricing exception
+EXC000212,TXP009228,Price Above Threshold,1095.30,1095.30,ADV016,MGR004,Approved,2026-07-05T15:56:04,2026-07-05T16:41:04,,Standard manager-approved F&I pricing exception
+EXC000213,TXP009239,Price Below Minimum,409.12,409.12,ADV006,MGR002,Approved,2026-07-06T09:09:59,2026-07-06T09:26:59,,Standard manager-approved F&I pricing exception
+EXC000214,TXP009273,Price Above Threshold,1155.91,1155.91,ADV002,MGR001,Approved,2026-07-07T11:28:34,2026-07-07T11:58:34,,Standard manager-approved F&I pricing exception
+EXC000215,TXP009282,Price Above Threshold,1349.19,1349.19,ADV004,MGR001,Approved,2026-07-07T12:48:25,2026-07-07T13:06:25,,Standard manager-approved F&I pricing exception
+EXC000216,TXP009288,Price Below Minimum,1140.30,1140.30,ADV021,MGR005,Approved,2026-07-07T14:43:02,2026-07-07T15:16:02,,Standard manager-approved F&I pricing exception
+EXC000217,TXP009336,Price Below Minimum,377.09,377.09,ADV022,MGR005,Approved,2026-07-08T17:20:55,2026-07-08T17:30:55,,Standard manager-approved F&I pricing exception
+EXC000218,TXP009366,Price Below Minimum,413.01,413.01,ADV020,MGR004,Approved,2026-07-09T14:36:30,2026-07-09T15:07:30,,Standard manager-approved F&I pricing exception
+EXC000219,TXP009385,Price Above Threshold,1075.70,1075.70,ADV014,MGR003,Approved,2026-07-10T10:08:50,2026-07-10T10:23:50,,Standard manager-approved F&I pricing exception
+EXC000220,TXP009466,Price Above Threshold,1083.32,1083.32,ADV017,MGR004,Approved,2026-07-12T19:46:43,2026-07-12T20:16:43,,Standard manager-approved F&I pricing exception
+EXC000221,TXP009474,Price Above Threshold,1349.05,1349.05,ADV025,MGR005,Approved,2026-07-13T09:35:43,2026-07-13T10:16:43,,Standard manager-approved F&I pricing exception
+EXC000222,TXP009482,Price Below Minimum,439.43,439.43,ADV014,MGR003,Approved,2026-07-13T11:27:53,2026-07-13T11:37:53,,Standard manager-approved F&I pricing exception
+EXC000223,TXP009556,Price Above Threshold,3571.14,3571.14,ADV020,MGR004,Approved,2026-07-15T16:03:56,2026-07-15T16:43:56,,Standard manager-approved F&I pricing exception
+EXC000224,TXP009580,Price Above Threshold,1280.95,1280.95,ADV003,MGR001,Approved,2026-07-16T11:46:13,2026-07-16T12:01:13,,Standard manager-approved F&I pricing exception
+EXC000225,TXP009613,Price Below Minimum,1054.10,1054.10,ADV010,MGR002,Approved,2026-07-17T11:09:20,2026-07-17T11:36:20,,Standard manager-approved F&I pricing exception
+EXC000226,TXP009663,Price Above Threshold,1250.86,1250.86,ADV022,MGR005,Approved,2026-07-17T19:47:14,2026-07-17T20:30:14,,Standard manager-approved F&I pricing exception
+EXC000227,TXP009664,Price Above Threshold,1260.51,1260.51,ADV022,MGR005,Approved,2026-07-17T19:47:14,2026-07-17T20:24:14,,Standard manager-approved F&I pricing exception
+EXC000228,TXP009686,Price Above Threshold,1175.17,1175.17,ADV014,MGR003,Approved,2026-07-18T14:52:30,2026-07-18T15:36:30,,Standard manager-approved F&I pricing exception
+EXC000229,TXP009725,Price Above Threshold,1020.17,1020.17,ADV014,MGR003,Approved,2026-07-18T19:51:22,2026-07-18T20:23:22,,Standard manager-approved F&I pricing exception
+EXC000230,TXP009757,Price Below Minimum,472.12,472.12,ADV001,MGR001,Approved,2026-07-20T11:31:21,2026-07-20T11:40:21,,Standard manager-approved F&I pricing exception
+EXC000231,TXP009832,Price Above Threshold,1101.22,1101.22,ADV001,MGR001,Approved,2026-07-21T15:08:57,2026-07-21T15:42:57,,Standard manager-approved F&I pricing exception
+EXC000232,TXP009972,Price Above Threshold,1059.35,1059.35,ADV008,MGR002,Approved,2026-07-26T11:14:09,2026-07-26T11:45:09,,Standard manager-approved F&I pricing exception
+EXC000233,TXP009979,Price Below Minimum,1130.74,1130.74,ADV003,MGR001,Approved,2026-07-26T12:03:40,2026-07-26T12:35:40,,Standard manager-approved F&I pricing exception
+EXC000234,TXP009986,Price Below Minimum,368.53,368.53,ADV014,MGR003,Approved,2026-07-26T12:22:06,2026-07-26T12:41:06,,Standard manager-approved F&I pricing exception
+EXC000235,TXP010020,Price Above Threshold,1108.86,1108.86,ADV022,MGR005,Approved,2026-07-27T13:47:31,2026-07-27T14:09:31,,Standard manager-approved F&I pricing exception
+EXC000236,TXP010114,Price Below Minimum,1089.05,1089.05,ADV022,MGR005,Approved,2026-07-29T19:52:22,2026-07-29T20:30:22,,Standard manager-approved F&I pricing exception
+EXC000237,TXP010115,Price Above Threshold,1252.52,1252.52,ADV022,MGR005,Approved,2026-07-29T19:52:22,2026-07-29T20:17:22,,Standard manager-approved F&I pricing exception
+EXC000238,TXP010144,Price Above Threshold,1061.23,1061.23,ADV003,MGR001,Approved,2026-07-31T15:00:10,2026-07-31T15:33:10,,Standard manager-approved F&I pricing exception
+EXC000239,TXP010157,Price Below Minimum,423.48,423.48,ADV021,MGR005,Approved,2026-07-31T19:25:04,2026-07-31T19:52:04,,Standard manager-approved F&I pricing exception
+EXC000240,TXP010181,Price Below Minimum,1107.65,1107.65,ADV009,MGR002,Approved,2026-08-01T16:29:56,2026-08-01T16:43:56,,Standard manager-approved F&I pricing exception
+EXC000241,TXP010185,Price Above Threshold,1376.17,1376.17,ADV022,MGR005,Approved,2026-08-01T17:39:26,2026-08-01T18:14:26,,Standard manager-approved F&I pricing exception
+EXC000242,TXP010186,Price Below Minimum,439.77,439.77,ADV022,MGR005,Approved,2026-08-01T17:39:26,2026-08-01T17:56:26,,Standard manager-approved F&I pricing exception
+EXC000243,TXP010247,Price Above Threshold,3638.11,3638.11,ADV014,MGR003,Approved,2026-08-03T12:19:45,2026-08-03T12:57:45,,Standard manager-approved F&I pricing exception
+EXC000244,TXP010266,Price Above Threshold,1369.55,1369.55,ADV001,MGR001,Approved,2026-08-03T15:47:21,2026-08-03T16:19:21,,Standard manager-approved F&I pricing exception
+EXC000245,TXP010268,Price Above Threshold,1044.68,1044.68,ADV010,MGR002,Approved,2026-08-03T15:59:29,2026-08-03T16:07:29,,Standard manager-approved F&I pricing exception
+EXC000246,TXP010396,Price Above Threshold,1052.09,1052.09,ADV024,MGR005,Approved,2026-08-07T13:13:29,2026-08-07T13:41:29,,Standard manager-approved F&I pricing exception
+EXC000247,TXP010445,Price Below Minimum,441.55,441.55,ADV022,MGR005,Approved,2026-08-09T10:51:42,2026-08-09T11:29:42,,Standard manager-approved F&I pricing exception
+EXC000248,TXP010470,Price Below Minimum,394.54,394.54,ADV007,MGR002,Approved,2026-08-09T17:24:59,2026-08-09T17:39:59,,Standard manager-approved F&I pricing exception
+EXC000249,TXP010492,Price Below Minimum,404.58,404.58,ADV014,MGR003,Approved,2026-08-10T10:35:12,2026-08-10T11:17:12,,Standard manager-approved F&I pricing exception
+EXC000250,TXP010516,Price Below Minimum,1061.31,1061.31,ADV002,MGR001,Approved,2026-08-11T09:42:33,2026-08-11T10:10:33,,Standard manager-approved F&I pricing exception
+EXC000251,TXP010523,Price Above Threshold,1079.01,1079.01,ADV018,MGR004,Approved,2026-08-11T10:36:12,2026-08-11T10:48:12,,Standard manager-approved F&I pricing exception
+EXC000252,TXP010552,Price Below Minimum,365.00,365.00,ADV004,MGR001,Approved,2026-08-11T19:16:20,2026-08-11T19:35:20,,Standard manager-approved F&I pricing exception
+EXC000253,TXP010582,Price Above Threshold,972.38,972.38,ADV008,MGR002,Approved,2026-08-12T16:42:59,2026-08-12T17:21:59,,Standard manager-approved F&I pricing exception
+EXC000254,TXP010612,Price Above Threshold,3485.59,3485.59,ADV013,MGR003,Approved,2026-08-13T12:01:31,2026-08-13T12:36:31,,Standard manager-approved F&I pricing exception
+EXC000255,TXP010635,Price Below Minimum,460.83,460.83,ADV022,MGR005,Approved,2026-08-14T14:03:45,2026-08-14T14:20:45,,Standard manager-approved F&I pricing exception
+EXC000256,TXP010649,Price Below Minimum,393.99,393.99,ADV012,MGR003,Approved,2026-08-14T16:23:57,2026-08-14T16:42:57,,Standard manager-approved F&I pricing exception
+EXC000257,TXP010661,Price Above Threshold,3893.90,3893.90,ADV022,MGR005,Approved,2026-08-15T09:07:22,2026-08-15T09:44:22,,Standard manager-approved F&I pricing exception
+EXC000258,TXP010678,Price Above Threshold,1266.35,1266.35,ADV022,MGR005,Approved,2026-08-15T16:23:12,2026-08-15T16:52:12,,Standard manager-approved F&I pricing exception
+EXC000259,TXP010683,Price Below Minimum,445.31,445.31,ADV022,MGR005,Approved,2026-08-15T16:46:26,2026-08-15T16:54:26,,Standard manager-approved F&I pricing exception
+EXC000260,TXP010688,Price Above Threshold,3596.55,3596.55,ADV014,MGR003,Approved,2026-08-15T18:04:22,2026-08-15T18:42:22,,Standard manager-approved F&I pricing exception
+EXC000261,TXP010690,Price Above Threshold,1068.74,1068.74,ADV014,MGR003,Approved,2026-08-15T18:04:22,2026-08-15T18:43:22,,Standard manager-approved F&I pricing exception
+EXC000262,TXP010691,Price Above Threshold,1322.88,1322.88,ADV014,MGR003,Approved,2026-08-15T18:04:22,2026-08-15T18:22:22,,Standard manager-approved F&I pricing exception
+EXC000263,TXP010788,Price Above Threshold,976.73,976.73,ADV007,MGR002,Approved,2026-08-19T11:51:47,2026-08-19T12:19:47,,Standard manager-approved F&I pricing exception
+EXC000264,TXP010796,Price Above Threshold,1102.90,1102.90,ADV014,MGR003,Approved,2026-08-19T13:04:31,2026-08-19T13:41:31,,Standard manager-approved F&I pricing exception
+EXC000265,TXP010907,Price Below Minimum,1094.22,1094.22,ADV014,MGR003,Approved,2026-08-22T13:15:22,2026-08-22T13:27:22,,Standard manager-approved F&I pricing exception
+EXC000266,TXP010922,Price Above Threshold,1132.15,1132.15,ADV007,MGR002,Approved,2026-08-23T12:59:36,2026-08-23T13:41:36,,Standard manager-approved F&I pricing exception
+EXC000267,TXP010927,Price Above Threshold,3725.12,3725.12,ADV003,MGR001,Approved,2026-08-23T16:10:55,2026-08-23T16:42:55,,Standard manager-approved F&I pricing exception
+EXC000268,TXP010941,Price Below Minimum,366.43,366.43,ADV019,MGR004,Approved,2026-08-24T10:47:44,2026-08-24T11:22:44,,Standard manager-approved F&I pricing exception
+EXC000269,TXP010958,Price Below Minimum,375.64,375.64,ADV003,MGR001,Approved,2026-08-24T13:41:06,2026-08-24T13:51:06,,Standard manager-approved F&I pricing exception
+EXC000270,TXP010978,Price Above Threshold,3678.31,3678.31,ADV014,MGR003,Approved,2026-08-25T12:39:08,2026-08-25T13:03:08,,Standard manager-approved F&I pricing exception
+EXC000271,TXP010985,Price Above Threshold,3936.56,3936.56,ADV021,MGR005,Approved,2026-08-25T15:49:57,2026-08-25T16:28:57,,Standard manager-approved F&I pricing exception
+EXC000272,TXP011077,Price Above Threshold,1213.85,1213.85,ADV007,MGR002,Approved,2026-08-28T09:14:27,2026-08-28T09:29:27,,Standard manager-approved F&I pricing exception
+EXC000273,TXP011159,Price Above Threshold,1133.16,1133.16,ADV022,MGR005,Approved,2026-08-30T17:17:48,2026-08-30T18:00:48,,Standard manager-approved F&I pricing exception
+EXC000274,TXP011167,Price Below Minimum,1072.36,1072.36,ADV022,MGR005,Approved,2026-08-30T19:59:42,2026-08-30T20:38:42,,Standard manager-approved F&I pricing exception
+EXC000275,TXP011185,Price Below Minimum,408.95,408.95,ADV016,MGR004,Approved,2026-09-01T18:40:48,2026-09-01T18:48:48,,Standard manager-approved F&I pricing exception
+EXC000276,TXP011213,Price Above Threshold,1235.79,1235.79,ADV016,MGR004,Approved,2026-09-02T15:18:09,2026-09-02T16:02:09,,Standard manager-approved F&I pricing exception
+EXC000277,TXP011224,Price Below Minimum,416.52,416.52,ADV007,MGR002,Approved,2026-09-02T16:21:11,2026-09-02T16:41:11,,Standard manager-approved F&I pricing exception
+EXC000278,TXP011265,Price Above Threshold,3368.36,3368.36,ADV014,MGR003,Approved,2026-09-04T15:54:50,2026-09-04T16:14:50,,Standard manager-approved F&I pricing exception
+EXC000279,TXP011278,Price Below Minimum,397.76,397.76,ADV011,MGR003,Approved,2026-09-04T19:35:04,2026-09-04T19:54:04,,Standard manager-approved F&I pricing exception
+EXC000280,TXP011279,Price Above Threshold,947.18,947.18,ADV011,MGR003,Approved,2026-09-04T19:35:04,2026-09-04T20:06:04,,Standard manager-approved F&I pricing exception
+EXC000281,TXP011316,Price Above Threshold,1276.23,1276.23,ADV013,MGR003,Approved,2026-09-05T18:49:36,2026-09-05T19:26:36,,Standard manager-approved F&I pricing exception
+EXC000282,TXP011329,Price Above Threshold,1168.32,1168.32,ADV007,MGR002,Approved,2026-09-06T09:50:14,2026-09-06T10:02:14,,Standard manager-approved F&I pricing exception
+EXC000283,TXP011367,Price Below Minimum,1051.70,1051.70,ADV002,MGR001,Approved,2026-09-06T17:49:50,2026-09-06T18:16:50,,Standard manager-approved F&I pricing exception
+EXC000284,TXP011404,Price Below Minimum,1073.86,1073.86,ADV004,MGR001,Approved,2026-09-07T18:00:50,2026-09-07T18:29:50,,Standard manager-approved F&I pricing exception
+EXC000285,TXP011435,Price Above Threshold,3622.11,3622.11,ADV014,MGR003,Approved,2026-09-08T17:50:04,2026-09-08T18:17:04,,Standard manager-approved F&I pricing exception
+EXC000286,TXP011446,Price Below Minimum,407.41,407.41,ADV022,MGR005,Approved,2026-09-09T12:13:16,2026-09-09T12:51:16,,Standard manager-approved F&I pricing exception
+EXC000287,TXP011463,Price Above Threshold,3627.49,3627.49,ADV003,MGR001,Approved,2026-09-09T16:24:22,2026-09-09T16:42:22,,Standard manager-approved F&I pricing exception
+EXC000288,TXP011470,Price Above Threshold,1069.34,1069.34,ADV014,MGR003,Approved,2026-09-10T12:32:00,2026-09-10T12:44:00,,Standard manager-approved F&I pricing exception
+EXC000289,TXP011503,Price Below Minimum,370.21,370.21,ADV003,MGR001,Approved,2026-09-11T13:03:52,2026-09-11T13:15:52,,Standard manager-approved F&I pricing exception
+EXC000290,TXP011542,Price Above Threshold,1148.41,1148.41,ADV023,MGR005,Approved,2026-09-12T19:18:21,2026-09-12T19:54:21,,Standard manager-approved F&I pricing exception
+EXC000291,TXP011597,Price Above Threshold,1167.05,1167.05,ADV005,MGR001,Approved,2026-09-15T09:27:11,2026-09-15T10:00:11,,Standard manager-approved F&I pricing exception
+EXC000292,TXP011617,Price Below Minimum,1072.18,1072.18,ADV014,MGR003,Approved,2026-09-16T13:17:47,2026-09-16T13:29:47,,Standard manager-approved F&I pricing exception
+EXC000293,TXP011662,Price Below Minimum,1138.82,1138.82,ADV022,MGR005,Approved,2026-09-17T11:22:34,2026-09-17T11:31:34,,Standard manager-approved F&I pricing exception
+EXC000294,TXP011687,Price Above Threshold,1251.90,1251.90,ADV014,MGR003,Approved,2026-09-17T15:40:19,2026-09-17T16:20:19,,Standard manager-approved F&I pricing exception
+EXC000295,TXP011756,Price Above Threshold,1401.97,1401.97,ADV021,MGR005,Approved,2026-09-19T12:13:14,2026-09-19T12:54:14,,Standard manager-approved F&I pricing exception
+EXC000296,TXP011771,Price Below Minimum,390.51,390.51,ADV018,MGR004,Approved,2026-09-20T10:24:19,2026-09-20T10:46:19,,Standard manager-approved F&I pricing exception
+EXC000297,TXP011778,Price Above Threshold,1191.06,1191.06,ADV022,MGR005,Approved,2026-09-20T12:41:40,2026-09-20T13:16:40,,Standard manager-approved F&I pricing exception
+EXC000298,TXP011779,Price Above Threshold,1089.27,1089.27,ADV022,MGR005,Approved,2026-09-20T12:41:40,2026-09-20T12:53:40,,Standard manager-approved F&I pricing exception
+EXC000299,TXP011820,Price Above Threshold,1179.30,1179.30,ADV002,MGR001,Approved,2026-09-21T11:08:03,2026-09-21T11:31:03,,Standard manager-approved F&I pricing exception
+EXC000300,TXP011842,Price Above Threshold,1054.12,1054.12,ADV014,MGR003,Approved,2026-09-22T09:11:58,2026-09-22T09:27:58,,Standard manager-approved F&I pricing exception
+EXC000301,TXP011850,Price Above Threshold,3358.64,3358.64,ADV011,MGR003,Approved,2026-09-22T13:25:12,2026-09-22T14:05:12,,Standard manager-approved F&I pricing exception
+EXC000302,TXP011879,Price Below Minimum,1022.52,1022.52,ADV014,MGR003,Approved,2026-09-23T13:26:39,2026-09-23T13:38:39,,Standard manager-approved F&I pricing exception
+EXC000303,TXP011902,Price Above Threshold,1265.30,1265.30,ADV023,MGR005,Approved,2026-09-25T09:21:57,2026-09-25T09:33:57,,Standard manager-approved F&I pricing exception
+EXC000304,TXP011906,Price Below Minimum,1075.32,1075.32,ADV014,MGR003,Approved,2026-09-25T09:36:19,2026-09-25T10:10:19,,Standard manager-approved F&I pricing exception
+EXC000305,TXP011914,Price Above Threshold,3408.98,3408.98,ADV014,MGR003,Approved,2026-09-25T12:23:13,2026-09-25T12:35:13,,Standard manager-approved F&I pricing exception
+EXC000306,TXP011970,Price Below Minimum,366.69,366.69,ADV016,MGR004,Approved,2026-09-26T14:56:33,2026-09-26T15:22:33,,Standard manager-approved F&I pricing exception
+EXC000307,TXP011988,Price Above Threshold,1145.54,1145.54,ADV002,MGR001,Approved,2026-09-27T10:05:30,2026-09-27T10:36:30,,Standard manager-approved F&I pricing exception
+EXC000308,TXP012020,Price Above Threshold,1261.46,1261.46,ADV022,MGR005,Approved,2026-09-27T17:58:27,2026-09-27T18:34:27,,Standard manager-approved F&I pricing exception
+EXC000309,TXP012023,Price Above Threshold,3665.82,3665.82,ADV014,MGR003,Approved,2026-09-27T18:30:58,2026-09-27T18:39:58,,Standard manager-approved F&I pricing exception
+EXC000310,TXP012024,Price Above Threshold,1057.87,1057.87,ADV014,MGR003,Approved,2026-09-27T18:30:58,2026-09-27T18:39:58,,Standard manager-approved F&I pricing exception
+EXC000311,TXP012048,Price Above Threshold,3796.17,3796.17,ADV005,MGR001,Approved,2026-09-28T14:58:18,2026-09-28T15:09:18,,Standard manager-approved F&I pricing exception
+EXC000312,TXP012095,Price Above Threshold,1382.20,1382.20,ADV022,MGR005,Approved,2026-09-29T18:15:41,2026-09-29T18:45:41,,Standard manager-approved F&I pricing exception
+EXC000313,TXP012126,Price Above Threshold,1310.93,1310.93,ADV009,MGR002,Approved,2026-09-30T18:52:45,2026-09-30T19:11:45,,Standard manager-approved F&I pricing exception
+EXC000314,TXP012138,Price Above Threshold,1125.32,1125.32,ADV020,MGR004,Approved,2026-10-01T15:56:44,2026-10-01T16:26:44,,Standard manager-approved F&I pricing exception
+EXC000315,TXP012201,Price Above Threshold,1342.67,1342.67,ADV022,MGR005,Approved,2026-10-03T17:45:58,2026-10-03T17:55:58,,Standard manager-approved F&I pricing exception
+EXC000316,TXP012228,Price Above Threshold,1144.34,1144.34,ADV022,MGR005,Approved,2026-10-04T16:36:49,2026-10-04T17:15:49,,Standard manager-approved F&I pricing exception
+EXC000317,TXP012266,Price Above Threshold,1198.85,1198.85,ADV021,MGR005,Approved,2026-10-05T14:28:45,2026-10-05T14:37:45,,Standard manager-approved F&I pricing exception
+EXC000318,TXP012417,Price Above Threshold,1137.86,1137.86,ADV013,MGR003,Approved,2026-10-10T12:21:12,2026-10-10T13:00:12,,Standard manager-approved F&I pricing exception
+EXC000319,TXP012473,Price Above Threshold,1331.82,1331.82,ADV023,MGR005,Approved,2026-10-12T10:22:08,2026-10-12T11:01:08,,Standard manager-approved F&I pricing exception
+EXC000320,TXP012498,Price Above Threshold,3500.10,3500.10,ADV019,MGR004,Approved,2026-10-12T18:36:00,2026-10-12T19:10:00,,Standard manager-approved F&I pricing exception
+EXC000321,TXP012531,Price Below Minimum,1088.68,1088.68,ADV011,MGR003,Approved,2026-10-13T17:47:56,2026-10-13T18:20:56,,Standard manager-approved F&I pricing exception
+EXC000322,TXP012583,Price Above Threshold,3714.37,3714.37,ADV022,MGR005,Approved,2026-10-15T13:05:41,2026-10-15T13:13:41,,Standard manager-approved F&I pricing exception
+EXC000323,TXP012595,Price Above Threshold,1074.96,1074.96,ADV018,MGR004,Approved,2026-10-15T17:27:27,2026-10-15T17:54:27,,Standard manager-approved F&I pricing exception
+EXC000324,TXP012617,Price Above Threshold,1308.93,1308.93,ADV015,MGR003,Approved,2026-10-16T10:06:27,2026-10-16T10:21:27,,Standard manager-approved F&I pricing exception
+EXC000325,TXP012623,Price Above Threshold,1127.79,1127.79,ADV005,MGR001,Approved,2026-10-16T10:31:02,2026-10-16T11:11:02,,Standard manager-approved F&I pricing exception
+EXC000326,TXP012647,Price Above Threshold,1110.52,1110.52,ADV009,MGR002,Approved,2026-10-17T10:08:33,2026-10-17T10:50:33,,Standard manager-approved F&I pricing exception
+EXC000327,TXP012652,Price Above Threshold,1149.72,1149.72,ADV025,MGR005,Approved,2026-10-17T10:42:18,2026-10-17T10:50:18,,Standard manager-approved F&I pricing exception
+EXC000328,TXP012690,Price Above Threshold,1105.96,1105.96,ADV002,MGR001,Approved,2026-10-17T19:27:29,2026-10-17T19:39:29,,Standard manager-approved F&I pricing exception
+EXC000329,TXP012787,Price Above Threshold,3773.51,3773.51,ADV004,MGR001,Approved,2026-10-20T18:25:00,2026-10-20T18:57:00,,Standard manager-approved F&I pricing exception
+EXC000330,TXP012848,Price Above Threshold,1171.16,1171.16,ADV014,MGR003,Approved,2026-10-22T16:37:56,2026-10-22T16:52:56,,Standard manager-approved F&I pricing exception
+EXC000331,TXP012937,Price Below Minimum,413.40,413.40,ADV022,MGR005,Approved,2026-10-24T18:56:24,2026-10-24T19:37:24,,Standard manager-approved F&I pricing exception
+EXC000332,TXP012985,Price Above Threshold,1122.48,1122.48,ADV014,MGR003,Approved,2026-10-26T09:09:13,2026-10-26T09:27:13,,Standard manager-approved F&I pricing exception
+EXC000333,TXP013007,Price Above Threshold,1290.76,1290.76,ADV005,MGR001,Approved,2026-10-26T17:03:07,2026-10-26T17:38:07,,Standard manager-approved F&I pricing exception
+EXC000334,TXP013023,Price Above Threshold,1195.04,1195.04,ADV022,MGR005,Approved,2026-10-27T17:05:51,2026-10-27T17:20:51,,Standard manager-approved F&I pricing exception
+EXC000335,TXP013029,Price Below Minimum,403.61,403.61,ADV014,MGR003,Approved,2026-10-27T18:56:16,2026-10-27T19:14:16,,Standard manager-approved F&I pricing exception
+EXC000336,TXP013031,Price Below Minimum,370.75,370.75,ADV014,MGR003,Approved,2026-10-27T18:56:16,2026-10-27T19:37:16,,Standard manager-approved F&I pricing exception
+EXC000337,TXP013038,Price Above Threshold,1152.74,1152.74,ADV005,MGR001,Approved,2026-10-28T13:09:22,2026-10-28T13:49:22,,Standard manager-approved F&I pricing exception
+EXC000338,TXP013064,Price Above Threshold,3659.18,3659.18,ADV022,MGR005,Approved,2026-10-29T10:34:06,2026-10-29T11:14:06,,Standard manager-approved F&I pricing exception
+EXC000339,TXP013065,Price Below Minimum,430.15,430.15,ADV022,MGR005,Approved,2026-10-29T10:34:06,2026-10-29T10:59:06,,Standard manager-approved F&I pricing exception
+EXC000340,TXP013108,Price Above Threshold,1096.56,1096.56,ADV007,MGR002,Approved,2026-10-31T14:13:50,2026-10-31T14:53:50,,Standard manager-approved F&I pricing exception
+EXC000341,TXP013149,Price Above Threshold,3405.89,3405.89,ADV012,MGR003,Approved,2026-11-01T13:34:10,2026-11-01T14:01:10,,Standard manager-approved F&I pricing exception
+EXC000342,TXP013193,Price Above Threshold,1128.31,1128.31,ADV014,MGR003,Approved,2026-11-02T14:24:27,2026-11-02T14:52:27,,Standard manager-approved F&I pricing exception
+EXC000343,TXP013208,Price Below Minimum,418.67,418.67,ADV002,MGR001,Approved,2026-11-03T09:15:01,2026-11-03T09:48:01,,Standard manager-approved F&I pricing exception
+EXC000344,TXP013262,Price Below Minimum,1043.58,1043.58,ADV012,MGR003,Approved,2026-11-04T16:33:30,2026-11-04T16:43:30,,Standard manager-approved F&I pricing exception
+EXC000345,TXP013266,Price Above Threshold,3573.21,3573.21,ADV005,MGR001,Approved,2026-11-04T18:01:15,2026-11-04T18:20:15,,Standard manager-approved F&I pricing exception
+EXC000346,TXP013304,Price Above Threshold,1287.66,1287.66,ADV017,MGR004,Approved,2026-11-05T15:09:33,2026-11-05T15:42:33,,Standard manager-approved F&I pricing exception
+EXC000347,TXP013337,Price Below Minimum,401.70,401.70,ADV006,MGR002,Approved,2026-11-06T15:33:16,2026-11-06T15:44:16,,Standard manager-approved F&I pricing exception
+EXC000348,TXP013402,Price Above Threshold,1373.61,1373.61,ADV022,MGR005,Approved,2026-11-09T11:34:59,2026-11-09T12:16:59,,Standard manager-approved F&I pricing exception
+EXC000349,TXP013415,Price Above Threshold,1315.85,1315.85,ADV022,MGR005,Approved,2026-11-09T16:09:11,2026-11-09T16:42:11,,Standard manager-approved F&I pricing exception
+EXC000350,TXP013439,Price Below Minimum,448.80,448.80,ADV022,MGR005,Approved,2026-11-10T15:00:33,2026-11-10T15:16:33,,Standard manager-approved F&I pricing exception
+EXC000351,TXP013481,Price Above Threshold,1177.05,1177.05,ADV017,MGR004,Approved,2026-11-11T17:32:57,2026-11-11T18:13:57,,Standard manager-approved F&I pricing exception
+EXC000352,TXP013501,Price Above Threshold,1102.48,1102.48,ADV014,MGR003,Approved,2026-11-12T09:05:46,2026-11-12T09:33:46,,Standard manager-approved F&I pricing exception
+EXC000353,TXP013507,Price Below Minimum,423.61,423.61,ADV022,MGR005,Approved,2026-11-12T11:04:16,2026-11-12T11:33:16,,Standard manager-approved F&I pricing exception
+EXC000354,TXP013515,Price Above Threshold,1304.97,1304.97,ADV015,MGR003,Approved,2026-11-12T12:38:23,2026-11-12T12:48:23,,Standard manager-approved F&I pricing exception
+EXC000355,TXP013566,Price Above Threshold,1190.11,1190.11,ADV022,MGR005,Approved,2026-11-13T11:00:20,2026-11-13T11:12:20,,Standard manager-approved F&I pricing exception
+EXC000356,TXP013567,Price Above Threshold,1073.83,1073.83,ADV022,MGR005,Approved,2026-11-13T11:00:20,2026-11-13T11:11:20,,Standard manager-approved F&I pricing exception
+EXC000357,TXP013596,Price Above Threshold,1260.52,1260.52,ADV012,MGR003,Approved,2026-11-14T12:36:32,2026-11-14T13:06:32,,Standard manager-approved F&I pricing exception
+EXC000358,TXP013600,Price Below Minimum,1104.10,1104.10,ADV001,MGR001,Approved,2026-11-14T14:13:39,2026-11-14T14:32:39,,Standard manager-approved F&I pricing exception
+EXC000359,TXP013653,Price Below Minimum,396.39,396.39,ADV022,MGR005,Approved,2026-11-16T13:26:30,2026-11-16T13:51:30,,Standard manager-approved F&I pricing exception
+EXC000360,TXP013654,Price Below Minimum,441.59,441.59,ADV022,MGR005,Approved,2026-11-16T13:26:30,2026-11-16T13:49:30,,Standard manager-approved F&I pricing exception
+EXC000361,TXP013663,Price Above Threshold,1308.15,1308.15,ADV001,MGR001,Approved,2026-11-16T17:53:15,2026-11-16T18:14:15,,Standard manager-approved F&I pricing exception
+EXC000362,TXP013715,Price Above Threshold,1132.58,1132.58,ADV022,MGR005,Approved,2026-11-18T11:20:28,2026-11-18T11:44:28,,Standard manager-approved F&I pricing exception
+EXC000363,TXP013716,Price Above Threshold,1028.02,1028.02,ADV022,MGR005,Approved,2026-11-18T11:20:28,2026-11-18T12:00:28,,Standard manager-approved F&I pricing exception
+EXC000364,TXP013717,Price Above Threshold,1193.66,1193.66,ADV022,MGR005,Approved,2026-11-18T11:20:28,2026-11-18T12:05:28,,Standard manager-approved F&I pricing exception
+EXC000365,TXP013739,Price Above Threshold,1189.29,1189.29,ADV022,MGR005,Approved,2026-11-18T16:11:10,2026-11-18T16:47:10,,Standard manager-approved F&I pricing exception
+EXC000366,TXP013781,Price Below Minimum,419.50,419.50,ADV022,MGR005,Approved,2026-11-20T10:27:38,2026-11-20T10:46:38,,Standard manager-approved F&I pricing exception
+EXC000367,TXP013792,Price Above Threshold,3709.88,3709.88,ADV010,MGR002,Approved,2026-11-21T09:26:38,2026-11-21T09:44:38,,Standard manager-approved F&I pricing exception
+EXC000368,TXP013794,Price Above Threshold,1183.41,1183.41,ADV022,MGR005,Approved,2026-11-21T10:05:03,2026-11-21T10:29:03,,Standard manager-approved F&I pricing exception
+EXC000369,TXP013796,Price Below Minimum,382.19,382.19,ADV022,MGR005,Approved,2026-11-21T10:05:03,2026-11-21T10:47:03,,Standard manager-approved F&I pricing exception
+EXC000370,TXP013801,Price Above Threshold,950.86,950.86,ADV012,MGR003,Approved,2026-11-21T12:52:38,2026-11-21T13:07:38,,Standard manager-approved F&I pricing exception
+EXC000371,TXP013832,Price Above Threshold,1339.35,1339.35,ADV009,MGR002,Approved,2026-11-22T09:56:02,2026-11-22T10:38:02,,Standard manager-approved F&I pricing exception
+EXC000372,TXP013899,Price Above Threshold,1201.62,1201.62,ADV022,MGR005,Approved,2026-11-24T09:35:18,2026-11-24T10:19:18,,Standard manager-approved F&I pricing exception
+EXC000373,TXP013903,Price Above Threshold,1274.17,1274.17,ADV014,MGR003,Approved,2026-11-24T09:51:38,2026-11-24T10:07:38,,Standard manager-approved F&I pricing exception
+EXC000374,TXP013906,Price Below Minimum,433.66,433.66,ADV022,MGR005,Approved,2026-11-24T10:43:22,2026-11-24T11:22:22,,Standard manager-approved F&I pricing exception
+EXC000375,TXP013908,Price Above Threshold,1125.70,1125.70,ADV022,MGR005,Approved,2026-11-24T10:43:22,2026-11-24T11:17:22,,Standard manager-approved F&I pricing exception
+EXC000376,TXP013956,Price Above Threshold,3723.99,3723.99,ADV022,MGR005,Approved,2026-11-26T10:41:26,2026-11-26T11:14:26,,Standard manager-approved F&I pricing exception
+EXC000377,TXP013992,Price Above Threshold,1092.81,1092.81,ADV014,MGR003,Approved,2026-11-27T13:58:34,2026-11-27T14:15:34,,Standard manager-approved F&I pricing exception
+EXC000378,TXP014020,Price Above Threshold,1121.69,1121.69,ADV024,MGR005,Approved,2026-11-28T11:39:46,2026-11-28T12:24:46,,Standard manager-approved F&I pricing exception
+EXC000379,TXP014026,Price Above Threshold,1178.20,1178.20,ADV004,MGR001,Approved,2026-11-28T13:44:06,2026-11-28T14:17:06,,Standard manager-approved F&I pricing exception
+EXC000380,TXP014050,Price Below Minimum,430.29,430.29,ADV009,MGR002,Approved,2026-11-29T12:17:07,2026-11-29T12:51:07,,Standard manager-approved F&I pricing exception
+EXC000381,TXP000242,Price Above Threshold,3180.12,3180.12,ADV005,MGR001,Approved,2025-10-07T16:59:30,2025-10-07T17:17:30,,Approved price mismatched against final billed product_price
+EXC000382,TXP000244,Price Above Threshold,900.22,900.22,ADV005,MGR001,Approved,2025-10-07T16:59:30,2025-10-07T17:17:30,,Approved price mismatched against final billed product_price
+EXC000383,TXP000263,Price Above Threshold,1087.37,1087.37,ADV020,MGR004,Approved,2025-10-08T13:28:00,2025-10-08T13:46:00,,Approved price mismatched against final billed product_price
+EXC000384,TXP000266,Price Above Threshold,958.36,958.36,ADV018,MGR004,Approved,2025-10-08T14:03:47,2025-10-08T14:21:47,,Approved price mismatched against final billed product_price
+EXC000385,TXP000275,Price Above Threshold,1121.00,1121.00,ADV006,MGR002,Approved,2025-10-08T19:11:32,2025-10-08T19:29:32,,Approved price mismatched against final billed product_price
+EXC000386,TXP000280,Price Above Threshold,998.07,998.07,ADV003,MGR001,Approved,2025-10-08T19:48:53,2025-10-08T20:06:53,,Approved price mismatched against final billed product_price
+EXC000387,TXP000287,Price Above Threshold,3241.88,3241.88,ADV025,MGR005,Approved,2025-10-09T10:51:44,2025-10-09T11:09:44,,Approved price mismatched against final billed product_price
+EXC000388,TXP000288,Price Above Threshold,1017.45,1017.45,ADV025,MGR005,Approved,2025-10-09T10:51:44,2025-10-09T11:09:44,,Approved price mismatched against final billed product_price
+EXC000389,TXP000290,Price Above Threshold,1177.05,1177.05,ADV025,MGR005,Approved,2025-10-09T10:51:44,2025-10-09T11:09:44,,Approved price mismatched against final billed product_price
+EXC000390,TXP000293,Price Above Threshold,3241.88,3241.88,ADV023,MGR005,Approved,2025-10-09T13:24:11,2025-10-09T13:42:11,,Approved price mismatched against final billed product_price
+EXC000391,TXP000296,Price Above Threshold,1037.40,1037.40,ADV023,MGR005,Approved,2025-10-09T13:24:11,2025-10-09T13:42:11,,Approved price mismatched against final billed product_price
+EXC000392,TXP000298,Price Above Threshold,949.62,949.62,ADV015,MGR003,Approved,2025-10-09T15:40:08,2025-10-09T15:58:08,,Approved price mismatched against final billed product_price
+EXC000393,TXP000299,Price Above Threshold,856.52,856.52,ADV015,MGR003,Approved,2025-10-09T15:40:08,2025-10-09T15:58:08,,Approved price mismatched against final billed product_price
+EXC000394,TXP000301,Price Above Threshold,1177.05,1177.05,ADV023,MGR005,Approved,2025-10-09T16:21:31,2025-10-09T16:39:31,,Approved price mismatched against final billed product_price
+EXC000395,TXP000302,Price Above Threshold,2994.88,2994.88,ADV019,MGR004,Approved,2025-10-09T18:31:32,2025-10-09T18:49:32,,Approved price mismatched against final billed product_price
+EXC000396,TXP000305,Price Above Threshold,969.00,969.00,ADV006,MGR002,Approved,2025-10-09T18:34:38,2025-10-09T18:52:38,,Approved price mismatched against final billed product_price
+EXC000397,TXP000308,Price Above Threshold,939.93,939.93,ADV019,MGR004,Approved,2025-10-09T18:57:23,2025-10-09T19:15:23,,Approved price mismatched against final billed product_price
+EXC000398,TXP000313,Price Above Threshold,847.78,847.78,ADV016,MGR004,Approved,2025-10-09T19:40:44,2025-10-09T19:58:44,,Approved price mismatched against final billed product_price
+EXC000399,TXP000317,Price Above Threshold,969.00,969.00,ADV007,MGR002,Approved,2025-10-10T10:05:33,2025-10-10T10:23:33,,Approved price mismatched against final billed product_price
+EXC000400,TXP000318,Price Above Threshold,1121.00,1121.00,ADV007,MGR002,Approved,2025-10-10T10:05:33,2025-10-10T10:23:33,,Approved price mismatched against final billed product_price
+EXC000401,TXP000321,Price Above Threshold,1017.45,1017.45,ADV023,MGR005,Approved,2025-10-10T10:56:52,2025-10-10T11:14:52,,Approved price mismatched against final billed product_price
+EXC000402,TXP000323,Price Above Threshold,1037.40,1037.40,ADV023,MGR005,Approved,2025-10-10T10:56:52,2025-10-10T11:14:52,,Approved price mismatched against final billed product_price
+EXC000403,TXP000327,Price Above Threshold,1121.00,1121.00,ADV010,MGR002,Approved,2025-10-10T12:01:16,2025-10-10T12:19:16,,Approved price mismatched against final billed product_price
+EXC000404,TXP000328,Price Above Threshold,3025.75,3025.75,ADV014,MGR003,Approved,2025-10-10T13:50:40,2025-10-10T14:08:40,,Approved price mismatched against final billed product_price
+EXC000405,TXP000330,Price Above Threshold,968.24,968.24,ADV014,MGR003,Approved,2025-10-10T13:50:40,2025-10-10T14:08:40,,Approved price mismatched against final billed product_price
+EXC000406,TXP000669,Price Above Threshold,3718.88,,ADV025,,Missing,2025-10-21T09:03:45,,,Price exceeds approval threshold; manager sign-off missing
+EXC000407,TXP000677,Price Above Threshold,1138.47,,ADV009,,Missing,2025-10-21T10:50:21,,,Price exceeds approval threshold; manager sign-off missing
+EXC000408,TXP000683,Price Above Threshold,1063.29,,ADV014,,Missing,2025-10-21T16:26:30,,,Price exceeds approval threshold; manager sign-off missing
+EXC000409,TXP000685,Price Above Threshold,3592.89,,ADV021,,Missing,2025-10-21T17:50:17,,,Price exceeds approval threshold; manager sign-off missing
+EXC000410,TXP000693,Price Above Threshold,980.45,,ADV010,,Missing,2025-10-22T10:19:32,,,Price exceeds approval threshold; manager sign-off missing
+EXC000411,TXP000701,Price Above Threshold,3602.27,,ADV003,,Missing,2025-10-22T12:58:21,,,Price exceeds approval threshold; manager sign-off missing
+EXC000412,TXP000721,Price Above Threshold,1080.92,,ADV012,,Missing,2025-10-22T18:55:55,,,Price exceeds approval threshold; manager sign-off missing
+EXC000413,TXP000722,Price Above Threshold,944.57,,ADV012,,Missing,2025-10-22T18:55:55,,,Price exceeds approval threshold; manager sign-off missing
+EXC000414,TXP000750,Price Above Threshold,1124.82,,ADV001,,Missing,2025-10-23T17:05:27,,,Price exceeds approval threshold; manager sign-off missing
+EXC000415,TXP000753,Price Above Threshold,1124.01,,ADV018,,Missing,2025-10-23T18:01:51,,,Price exceeds approval threshold; manager sign-off missing
+EXC000416,TXP000761,Price Above Threshold,3543.02,,ADV006,,Missing,2025-10-24T11:25:05,,,Price exceeds approval threshold; manager sign-off missing
+EXC000417,TXP000763,Price Above Threshold,1008.79,,ADV006,,Missing,2025-10-24T11:25:05,,,Price exceeds approval threshold; manager sign-off missing
+EXC000418,TXP000774,Price Above Threshold,1179.78,,ADV021,MGR005,Rejected,2025-10-24T16:03:40,2025-10-24T16:17:40,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000419,TXP000775,Price Above Threshold,4062.45,,ADV022,MGR005,Rejected,2025-10-24T17:55:36,2025-10-24T18:09:36,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000420,TXP000788,Price Above Threshold,1157.31,,ADV003,MGR001,Rejected,2025-10-25T10:42:54,2025-10-25T10:56:54,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000421,TXP000794,Price Above Threshold,1123.60,,ADV008,MGR002,Rejected,2025-10-25T12:03:23,2025-10-25T12:17:23,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000422,TXP000795,Price Above Threshold,1250.80,,ADV008,MGR002,Rejected,2025-10-25T12:03:23,2025-10-25T12:17:23,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000423,TXP000804,Price Above Threshold,1089.89,,ADV016,MGR004,Rejected,2025-10-25T17:47:35,2025-10-25T18:01:35,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000424,TXP000810,Price Above Threshold,1179.78,,ADV024,MGR005,Rejected,2025-10-26T11:14:31,2025-10-26T11:28:31,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000425,TXP000816,Price Above Threshold,4062.45,,ADV021,MGR005,Rejected,2025-10-26T11:25:22,2025-10-26T11:39:22,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000426,TXP000817,Price Above Threshold,1313.34,,ADV021,MGR005,Rejected,2025-10-26T11:25:22,2025-10-26T11:39:22,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000427,TXP000827,Price Above Threshold,3791.62,,ADV015,MGR003,Rejected,2025-10-26T17:52:51,2025-10-26T18:06:51,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000428,TXP000830,Price Above Threshold,3869.00,,ADV007,MGR002,Rejected,2025-10-26T18:15:55,2025-10-26T18:29:55,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000429,TXP000831,Price Above Threshold,1250.80,,ADV007,MGR002,Rejected,2025-10-26T18:15:55,2025-10-26T18:29:55,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000430,TXP000833,Price Above Threshold,3752.93,,ADV017,MGR004,Rejected,2025-10-27T10:19:57,2025-10-27T10:33:57,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000431,TXP000836,Price Above Threshold,1213.28,,ADV017,MGR004,Rejected,2025-10-27T10:19:57,2025-10-27T10:33:57,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000432,TXP000837,Price Above Threshold,3869.00,,ADV009,MGR002,Rejected,2025-10-27T10:42:18,2025-10-27T10:56:18,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000433,TXP000843,Price Above Threshold,1225.78,,ADV014,MGR003,Rejected,2025-10-27T11:26:20,2025-10-27T11:40:20,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000434,TXP000846,Price Above Threshold,1225.78,,ADV013,MGR003,Rejected,2025-10-27T11:43:44,2025-10-27T11:57:44,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000435,TXP000850,Price Above Threshold,1089.89,,ADV016,MGR004,Rejected,2025-10-27T12:21:42,2025-10-27T12:35:42,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000436,TXP000856,Price Above Threshold,4062.45,,ADV023,MGR005,Rejected,2025-10-27T12:38:59,2025-10-27T12:52:59,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000437,TXP000861,Price Above Threshold,3869.00,,ADV008,MGR002,Rejected,2025-10-27T14:36:40,2025-10-27T14:50:40,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000438,TXP000865,Price Above Threshold,1089.89,,ADV019,MGR004,Rejected,2025-10-27T15:09:47,2025-10-27T15:23:47,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000439,TXP000873,Price Above Threshold,1288.32,,ADV002,MGR001,Rejected,2025-10-27T18:46:20,2025-10-27T19:00:20,Requested markup exceeds maximum policy ceiling,"Exception rejected by F&I Director, but product remained Purchased"
+EXC000440,TXP000014,Price Above Threshold,1060.80,,ADV010,,Pending,2025-10-01T19:26:25,,,Awaiting F&I Director review on Pending transaction
+EXC000441,TXP000414,Price Above Threshold,3549.00,,ADV021,,Pending,2025-10-13T11:16:11,,,Awaiting F&I Director review on Pending transaction
+EXC000442,TXP000415,Price Above Threshold,1113.84,,ADV021,,Pending,2025-10-13T11:16:11,,,Awaiting F&I Director review on Pending transaction
+EXC000443,TXP000417,Price Above Threshold,1004.64,,ADV021,,Pending,2025-10-13T11:16:11,,,Awaiting F&I Director review on Pending transaction
+EXC000444,TXP000519,Price Above Threshold,1113.84,,ADV025,,Pending,2025-10-16T09:30:11,,,Awaiting F&I Director review on Pending transaction
+EXC000445,TXP000551,Price Above Threshold,1113.84,,ADV021,,Pending,2025-10-17T11:20:36,,,Awaiting F&I Director review on Pending transaction
+EXC000446,TXP000712,Price Above Threshold,3278.60,,ADV018,,Pending,2025-10-22T17:23:20,,,Awaiting F&I Director review on Pending transaction
+EXC000447,TXP000713,Price Above Threshold,1028.98,,ADV018,,Pending,2025-10-22T17:23:20,,,Awaiting F&I Director review on Pending transaction
+EXC000448,TXP000966,Price Above Threshold,1135.68,,ADV025,,Pending,2025-10-30T10:21:23,,,Awaiting F&I Director review on Pending transaction
+EXC000449,TXP001184,Price Above Threshold,3380.00,,ADV008,,Pending,2025-11-05T19:57:04,,,Awaiting F&I Director review on Pending transaction
+EXC000450,TXP001185,Price Above Threshold,1060.80,,ADV008,,Pending,2025-11-05T19:57:04,,,Awaiting F&I Director review on Pending transaction
+EXC000451,TXP001187,Price Above Threshold,956.80,,ADV008,,Pending,2025-11-05T19:57:04,,,Awaiting F&I Director review on Pending transaction
+EXC000452,TXP001203,Price Above Threshold,3312.40,,ADV014,,Pending,2025-11-06T13:56:09,,,Awaiting F&I Director review on Pending transaction
+EXC000453,TXP001589,Price Above Threshold,3549.00,,ADV023,,Pending,2025-11-16T19:10:27,,,Awaiting F&I Director review on Pending transaction
+EXC000454,TXP001590,Price Above Threshold,1113.84,,ADV023,,Pending,2025-11-16T19:10:27,,,Awaiting F&I Director review on Pending transaction

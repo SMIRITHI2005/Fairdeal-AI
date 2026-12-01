@@ -1,0 +1,6 @@
+store_id,store_name,region,state,dealership_type,store_size,opening_date,monthly_transaction_capacity,active_status
+STORE001,Summit Valley Auto Mall,West,CA,Franchise,Large,2014-05-12,120,True
+STORE002,Pacific Crest Motors,West,WA,Multi-Brand,Medium,2017-09-01,95,True
+STORE003,Heartland Premier Auto,Midwest,IL,Franchise,Large,2012-03-19,115,True
+STORE004,Great Lakes Auto Group,Midwest,OH,Multi-Brand,Medium,2019-06-15,90,True
+STORE005,Lone Star Horizon Motors,South,TX,Luxury Franchise,Small,2021-02-08,70,True
